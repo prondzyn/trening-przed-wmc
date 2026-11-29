@@ -19,7 +19,7 @@ razem 21 pkt. W sumie 126 pkt za sześć testów.
 | # | Lektura | Test od | Materiały |
 |---|---|---|---|
 | 1 | Katarzyna Rygiel, „Piracki spadek. Na tropie tajemnic sprzed wieków” | 26.10.2026 | — |
-| 2 | Monika Radzikowska, „Wędrowcy z bagien” | 30.11.2026 | [test próbny](2026-2027/02-wedrowcy-z-bagien-test-probny.md) · [bank pytań i ściąga](2026-2027/02-wedrowcy-z-bagien.md) |
+| 2 | Monika Radzikowska, „Wędrowcy z bagien” | 30.11.2026 | [streszczenie](2026-2027/02-wedrowcy-z-bagien-streszczenie.md) · [test próbny](2026-2027/02-wedrowcy-z-bagien-test-probny.md) · [bank pytań i ściąga](2026-2027/02-wedrowcy-z-bagien.md) |
 | 3 | ? | 11.01.2027 | |
 | 4 | ? | 01.03.2027 | |
 | 5 | ? | 05.04.2027 | |

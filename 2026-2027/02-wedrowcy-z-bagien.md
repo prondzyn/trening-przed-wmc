@@ -8,6 +8,7 @@ jak ktoś wyglądał i dlaczego coś się stało. Ten plik idzie po kolei przez 
 zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
 
 - **W pliku:** 111 pytań zamkniętych i 8 pytań otwartych.
+- **Najpierw przeczytaj** [streszczenie](02-wedrowcy-z-bagien-streszczenie.md): cała fabuła po kolei, na jeden wieczór.
 - **Prawdziwy test WMC** ma 20 zadań i 21 pkt. Jego próbną wersję znajdziesz w [teście próbnym](02-wedrowcy-z-bagien-test-probny.md).
 - **Jak korzystać:** najpierw zrób rozdział sam, dopiero potem rozwiń „odpowiedź”. Gdy coś się nie zgadza,
   wróć do książki, do strony podanej w nawiasie (numery stron z wydania Zielonej Sowy, 2026).
@@ -777,9 +778,9 @@ Na teście mogą się pojawić krótkie odpowiedzi pisemne. Spróbuj odpowiedzie
 | **Rutka** | dziewczynka | zielony kaptur, czarno-złote włosy, tobołek, mapa | klątwa z książki z biblioteki: nie dłużej niż 3 dni w jednym miejscu | „wielodomna”, idzie dalej z wyboru, odwiedza rodzinne strony |
 | **Ot** | olbrzym, prawie 2× wyższy od człowieka | krzaczasta broda, ciemnozielony płaszcz, wielka chusteczka, płacze | nie chciał napadać na ludzi jak inne olbrzymy | zostaje u Jesiona |
 | **Wiadrosława** | wiedźma bez magii | węże we włosach, szklana kula (rozbita w Uskoku), „zapamiętajcie to sobie!” | kula nic nie pokazała, zaklęcia nie działają | zostaje u wiedźm jako nauczycielka |
-| **Szybki i Wspaniały Bill** | gadający pies | kowbojski kapelusz | po wypiciu wody z sadzawki nudził się na farmie | wraca na farmę, przestaje mówić |
+| **Szybki i Wspaniały Bill** | gadający pies | kowbojski kapelusz | po wypiciu wody z sadzawki nudził się na farmie | wraca na farmę, do gospodarza i braci (na chwilę zaniemówił ze wzruszenia) |
 | **Dryl** | drzewomorf (leśny duch) | kora, listki z uszu, mech, świetny kucharz | zamieniał się w drzewo dla żartu, naraził bliskich | zostaje u Jesiona |
-| **Jeż** | jeż | przepaska na oku, czerwone jabłko | mieszkał na bagnach („Jestem Jeż”) | idzie z Rutką, zostaje w sadzie u wiedźm. **To on jest narratorem!** |
+| **Jeż** | jeż | przepaska na oku, czerwone jabłko | mieszkał na bagnach („Jestem Jeż”) | idzie z Rutką, jedzie na jej kapeluszu do wiedźm i zostaje w gościnie u Wiadrosławy. **To on jest narratorem!** |
 | **Zjawa = Galt Szuuwa** | widmo, potem znów dziewczyna | widmowe skrzypce, biały szal | poczucie winy po śmierci brata Gawiego | odzyskuje melodię i imię („feniks”), wraca do rodziców |
 
 ### Postacie spotkane po drodze
