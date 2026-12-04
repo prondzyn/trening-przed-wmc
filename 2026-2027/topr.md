@@ -314,7 +314,7 @@ otwarte o problematykę i ściąga.
     - b) Zosia
     - c) pani Ania
     - d) Franek
-    <details><summary>odpowiedź</summary>d — Franek<br>Telefon wypadł mu z ręki, gdy się potknął. Każdy miał sam przejść sto kroków: Zosia w prawo, Franek w lewo, pan Marek do tyłu, a pani Ania do przodu.</details><br>
+    <details><summary>odpowiedź</summary>d — Franek<br>Telefon wypadł mu z ręki, gdy się potknął. Każdy miał zrobić sto kroków: Zosia sama w prawo, Franek sam w lewo, pan Marek do tyłu, a pani Ania do przodu.</details><br>
 42. Co według pana Stanisława jest najlepsze w czołówce? *(s. 71)*
     - a) że jest tania
     - b) że ma się wolne obie ręce
@@ -449,7 +449,7 @@ otwarte o problematykę i ściąga.
     - b) metalowe sanki, w których dziś zwozi się rannego
     - c) dawne drewniane narty bez kantów
     - d) kwiecista chusta z jedwabnymi frędzlami
-    <details><summary>odpowiedź</summary>b — metalowe sanki<br>Zwozi ją dwóch ratowników: jeden przed sankami, drugi za nimi. Dawniej narciarzy zwoził w toboganie jeden ratownik.</details><br>
+    <details><summary>odpowiedź</summary>b — metalowe sanki<br>Rannego zwozi w niej dwóch ratowników: jeden przed sankami, drugi za nimi. Dawniej narciarzy zwoził w toboganie jeden ratownik.</details><br>
 63. Co zatrzymało tobogan z rannym narciarzem, który wyrwał się ojcu pana Stanisława na Kasprowym? *(s. 111)*
     - a) drzewo
     - b) zaspa
@@ -683,7 +683,7 @@ otwarte o problematykę i ściąga.
     - b) w Centrum Edukacji Przyrodniczej TPN
     - c) w centrali TOPR-u
     - d) w zoo
-    <details><summary>odpowiedź</summary>b — w Centrum Edukacji Przyrodniczej TPN<br>Miał tylko półtora roku. Turyści dokarmiali go dla zdjęć, a gdy dopominał się jedzenia, zabili go. Stanęli przed sądem. Ciocia Jadzia: „To my, ludzie, jesteśmy najgroźniejszymi drapieżnikami”.</details><br>
+    <details><summary>odpowiedź</summary>b — w Centrum Edukacji Przyrodniczej TPN<br>Miał tylko półtora roku. Turyści zwabili go jedzeniem i robili sobie z nim zdjęcia. Gdy chcieli odejść, ruszył za nimi, dopominając się jedzenia, szarpnął jednego za plecak, a drugiego zranił pazurem. Wtedy go zabili. Stanęli przed sądem. Ciocia Jadzia: „To my, ludzie, jesteśmy najgroźniejszymi drapieżnikami”.</details><br>
 
 ## Aplikacja Ratunek i najtrudniejsze akcje TOPR-u (s. 179–199)
 
@@ -834,7 +834,7 @@ otwarte o problematykę i ściąga.
 123. Dlaczego krzyż TOPR-u jest błękitny? *(s. 237)*
      - a) bo ratownicy chcieli, żeby był w kolorze nieba nad Tatrami
      - b) bo przy zakładaniu TOPR-u zabrakło czerwonej farby
-     - c) bo Mariusz Zaruski chciał, żeby odróżniał się od innych, głównie od Czerwonego Krzyża
+     - c) bo Mariusz Zaruski chciał, żeby odróżniał się od innych krzyży
      - d) bo taki sam krzyż mają ratownicy ze Słowacji i Szwajcarii
      <details><summary>odpowiedź</summary>c — decyzja Zaruskiego<br>Krzyż jest błękitny na białym tle, żeby było go dobrze widać. W Kanadzie ratownicy mają krzyż żółty, w Austrii i Niemczech zielony, a Słowacy i Szwajcarzy zostali przy czerwonym.</details><br>
 124. Kto z dumą powiedział, że ratowników TOPR-u nazywa się „Rycerzami Błękitnego Krzyża”? *(s. 237)*
@@ -861,9 +861,9 @@ otwarte o problematykę i ściąga.
 127. Co zdziwiło Franka, gdy spojrzał na hangar Sokoła? *(s. 243–245)*
      - a) w hangarze mieszkał pies lawinowy
      - b) hangar był wykopany pod ziemią
-     - c) hangar stał zupełnie pusty
+     - c) w hangarze stały dwa śmigłowce
      - d) w ścianie był wycięty kształt śmigłowca
-     <details><summary>odpowiedź</summary>d — wycięty kształt śmigłowca<br>Hangar jest „skrojony na miarę” Sokoła. Silników nie wolno odpalać w środku, więc śmigłowiec wyciąga się na wózku. Wystarczą do tego cztery osoby.</details><br>
+     <details><summary>odpowiedź</summary>d — wycięty kształt śmigłowca<br>Hangar jest „skrojony dokładnie na miarę” Sokoła. Silników nie można odpalić w środku, więc śmigłowiec wyciąga się na wózku. Wystarczą do tego cztery osoby.</details><br>
 128. W którym roku w Tatry przyleciał pierwszy śmigłowiec, SM-1? *(s. 247)*
      - a) w 1909
      - b) w 1962
@@ -913,7 +913,7 @@ otwarte o problematykę i ściąga.
      - a) przez brzeg zamarzniętego Morskiego Oka
      - b) przez tajne przejście pod kuźnią
      - c) przez szczelinę w północnej ścianie Giewontu
-     - d) przez całą Dolinę Strążyską
+     - d) przez szczyt Kasprowego Wierchu
      <details><summary>odpowiedź</summary>c — przez szczelinę w północnej ścianie Giewontu<br>Za szczeliną był mokry, ciasny korytarz, a na końcu wielka grota z jeziorem i stalaktytami. Pod ścianami spali rycerze, a przy jeziorze stały konie.</details><br>
 136. Co Fakla dostał od rycerza, gdy skończył pracę w grocie? *(s. 258–259)*
      - a) złoty miecz i srebrną zbroję
@@ -951,13 +951,13 @@ Na teście mogą się pojawić krótkie odpowiedzi pisemne. Spróbuj odpowiedzie
 2. Jak zmienia się relacja Jaśka i Franka?
    <details><summary>przykładowa odpowiedź</summary>Na początku Jasiek uważa Franka za „mieszczucha” i dokucza mu gwarą. Franek boi się Jaśka i Bacy. Z czasem Franek staje się pewniejszy siebie, a Jasiek walczy ze sobą, ale w końcu, bo zrobiło mu się go żal, obiecuje zapytać tatę, czy Franek może jechać do centrali. Rano rzeczywiście pyta, choć w duchu liczy, że tata odmówi. Na pożegnanie Jaśkowi „zmiękło serce”.</details><br>
 3. Dlaczego przed wyjściem w góry trzeba zostawić wiadomość, dokąd i jaką trasą się idzie? Podaj przykład z książki.
-   <details><summary>przykładowa odpowiedź</summary>Gdy ktoś się zgubi, ratownicy wiedzą, gdzie szukać, i nie tracą czasu. Rodzinę Franka znaleziono szybko, bo pan Stanisław wiedział, dokąd poszli, a pani Ania opisała, gdzie są. Marcinka i Szymka szukano całą noc w dwóch miejscach, bo nikomu nie powiedzieli, dokąd idą. Grotołazi zostawiają „godzinę alarmową” i dzięki temu ratownicy przyszli po grotołaza z Jaskini Ptasiej.</details><br>
+   <details><summary>przykładowa odpowiedź</summary>Gdy ktoś się zgubi, ratownicy wiedzą, gdzie szukać, i nie tracą czasu. Rodzinę Franka znaleziono szybko, bo pan Stanisław wiedział, dokąd poszli, a pani Ania opisała, gdzie są. Marcinka i Szymka ratownicy szukali całą noc i nie mieli pojęcia, gdzie: podzielili się na dwie ekipy (Tatry Zachodnie i Pięć Stawów), bo ani mama Marcinka, ani mama Szymka nie wiedziały, dokąd chłopcy poszli. Grotołazi zostawiają „godzinę alarmową” i dzięki temu ratownicy przyszli po grotołaza z Jaskini Ptasiej.</details><br>
 4. Co znaczy „braterstwo liny”? Porównaj dwie historie z rozdziału „Braterstwo liny”.
    <details><summary>przykładowa odpowiedź</summary>W górach odpowiadamy nie tylko za siebie, ale też za tych, z którymi idziemy, i nie zostawiamy nikogo w potrzebie. Dwie panie zostawiły koleżankę na szlaku z Krzyżnego, a ona spadła i musiała czekać na ratowników. Turyści na Zmarzłych Czubach zrobili ludzki łańcuch i uratowali obcego człowieka, choć ryzykowali.</details><br>
 5. Dlaczego pan Jędrzej mówi „Niedźwiedź to nie miś”? Podaj przykład z książki.
    <details><summary>przykładowa odpowiedź</summary>Bo niedźwiedź to groźny, dziki drapieżnik, a nie pluszowa maskotka. Gdy ludzie go dokarmiają, zwierzę przestaje się bać ludzi i to kończy się źle dla niego. Niedźwiedzica Magda i jej dzieci trafiły do zoo, a półtoraroczny niedźwiadek z Doliny Chochołowskiej został zabity przez turystów, którzy go dokarmiali dla zdjęć.</details><br>
 6. Czy w górach wystarczą telefon, GPS, aplikacja i dron? Co o tym mówią pan Stanisław i pan Jędrzej?
-   <details><summary>przykładowa odpowiedź</summary>Nie wystarczą. Pan Stanisław przypomina, że na mrozie nie wiadomo, ile wytrzyma bateria, a w Tatrach nie wszędzie jest zasięg, więc trzeba mieć mapę, kompas i czołówkę. Pan Jędrzej docenia aplikację Ratunek i drony, ale mówi, że sprzęt bywa zawodny: dron wysłany do turystów w rejonie Kopy Kondrackiej nie wrócił, a turystów i tak sprowadzili ratownicy. Pan Stanisław podsumowuje: „Nic nie zastąpi człowieka”.</details><br>
+   <details><summary>przykładowa odpowiedź</summary>Nie wystarczą. Pan Stanisław przypomina, że na mrozie nie wiadomo, ile wytrzyma bateria, a w Tatrach nie wszędzie jest zasięg. Mówi też: „nic nie zastąpi mapy i kompasu”. Pan Jędrzej docenia aplikację Ratunek i drony, ale mówi, że sprzęt bywa zawodny: dron wysłany do turystów w rejonie Kopy Kondrackiej nie wrócił, a turystów i tak sprowadzili ratownicy. Pan Stanisław podsumowuje: „Nic nie zastąpi człowieka”.</details><br>
 7. Dlaczego praca w TOPR-ze to „służba”? Podaj przykład.
    <details><summary>przykładowa odpowiedź</summary>Ratownicy idą na każde wezwanie, w każdą pogodę, często ryzykując życie. Klimek Bachleda nie posłuchał rozkazu powrotu, bo chciał dojść do rannego („Mus iść! Mus czleka ratować”), i zginął. Sebastian zrezygnował z wakacji z rodziną, a pana Jędrzeja podczas akcji w jaskini prawie miesiąc nie było w domu: wpadał tylko, żeby się przespać. Pani Kasia mówi, że rodzina ratownika musi to zrozumieć i szanować.</details><br>
 8. Czego uczy tragedia na Giewoncie w 2019 roku?
@@ -996,7 +996,7 @@ i Maciek**, mechanik **Adam**.
 - **Klimek (Klemens) Bachleda** — najsłynniejszy ratownik, pierwszy, który zginął, idąc na pomoc (sierpień 1910,
   Mały Jaworowy Szczyt). „Mus iść! Mus czleka ratować”. Na grobie: „Poświęcił się i zginął”.
 - **Staś Szulakiewicz** — 20-letni student, ranny taternik, do którego szła wyprawa w 1910 roku. Nie przeżył.
-- **Jan Krzeptowski-Sabała** — najsłynniejszy gawędziarz i kłusownik, „morderca niedźwiedzi” (9 niedźwiedzi).
+- **Jan Krzeptowski-Sabała** — najsłynniejszy gawędziarz i kłusownik, „morderca niedźwiedzi” (podobno zabił 9 niedźwiedzi).
 - **Tytus Chałubiński** — lekarz z Warszawy, który „odkrył” Zakopane; wierzył, że tatrzańskie powietrze leczy gruźlicę;
   „wycieczki bez programu”.
 - **Bernard z Aosty** — włoski zakonnik, założył dwa schroniska w Alpach; święty, patron ratowników górskich.
@@ -1049,7 +1049,7 @@ i Maciek**, mechanik **Adam**.
 | 1910 (5 sierpnia) | do TOPR-u przyszła wiadomość o rannym Stasiu Szulakiewiczu; w tej wyprawie zginął Klimek Bachleda |
 | 1010 / 1987 / 2301 m | Kuźnice / Kasprowy Wierch / Świnica |
 | 10–15 stopni | o tyle może spaść temperatura w „letnim pakiecie niespodziance” |
-| 9 | niedźwiedzi zabitych przez Sabałę |
+| 9 | niedźwiedzi podobno zabitych przez Sabałę |
 | ok. 16 / ok. 40 | niedźwiedzi po polskiej / słowackiej stronie Tatr |
 | blisko 60 km/h | prędkość biegnącego niedźwiedzia |
 | 4 °C | temperatura w tatrzańskich jaskiniach |

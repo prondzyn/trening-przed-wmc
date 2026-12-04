@@ -59,8 +59,8 @@ Gospodarz okazuje się **Stanisławem Gąsienicą**, słynnym przewodnikiem i ra
 masa śniegu, która porywa wszystko po drodze. Gdy się zatrzyma, śnieg twardnieje jak **gips**. Zasypanego trzeba
 odkopać w ciągu **15 minut**. Potrzebny jest **zestaw lawinowy**: **detektor** (piszczy, gdy odnajdzie urządzenie zasypanego),
 **sonda** (długa tyczka, którą szuka się dokładnego miejsca) i **łopata lawinowa**. Pani Kasia, **pielęgniarka**,
-wspomina chłopaka, który przeżył kilkanaście godzin pod śniegiem, bo lawina wtłoczyła go w koryto potoku.
-Ale najczęściej wypadki lawinowe kończą się źle. Właściwie tylko **świadkowie** mogą uratować zasypanego,
+wspomina chłopaka, który przeżył kilkanaście godzin pod śniegiem. Pan Stanisław wyjaśnia, że lawina wtłoczyła go
+w koryto potoku. Ale najczęściej wypadki lawinowe kończą się źle. Właściwie tylko **świadkowie** mogą uratować zasypanego,
 bo są na miejscu od razu.
 
 Przez radio słychać, że wydobyto pierwszą osobę i trwa reanimacja. Pan Stanisław opowiada o psach. **Baca** jest
@@ -81,8 +81,8 @@ ojciec, ratownik ze **słynnej jedenastki pionierów**.
 współzałożycielem i pierwszym naczelnikiem). Zgłosiło się
 wtedy **11 ochotników**, świetnych przewodników i taterników. „Ochotnicze”, bo dawniej ratownicy nie dostawali
 pieniędzy. Na czele stoi **naczelnik**. Przez blisko sto lat przyrzeczenie złożyło **8 kobiet**, a niedawno
-kolejne dwie. W historii TOPR-u podczas akcji zginęło **8 ratowników**. Pan Stanisław przytacza słowa przysięgi
-ratowniczej: być **„Na każde wezwanie Naczelnika”**. Przez radio słychać, że wydobyto pozostałych dwóch turystów, w ciężkim stanie.
+kolejne dwie. Pan Stanisław przytacza słowa przysięgi ratowniczej: być **„Na każde wezwanie Naczelnika”**.
+W historii TOPR-u podczas akcji zginęło **8 ratowników**. Przez radio słychać, że wydobyto pozostałych dwóch turystów, w ciężkim stanie.
 
 ## Zgubieni po ciemku i opowieść cioci Jadzi (s. 45–59)
 
@@ -97,7 +97,7 @@ Strążyskiej, podbiegają w stronę **Przełęczy w Grzybowcu** i tam znajdują
 herbatę z sokiem malinowym.
 
 Wpada **ciocia Jadzia** i opowiada historię sprzed około trzydziestu lat. **Marcinek**, syn pani Kasi, nauczycielki
-francuskiego, poszedł z przyjacielem **Szymkiem** w góry, **nikomu nie mówiąc dokąd**. Ratownicy szukali ich całą noc,
+francuskiego, poszedł z przyjacielem **Szymkiem** w góry i **ani jego mama, ani mama Szymka nie wiedziały, dokąd**. Ratownicy szukali ich całą noc,
 a chłopcy spali w **starym, opuszczonym schronisku w Pięciu Stawach**. Za karę Marcinek **sprzątał garaże TOPR-u**,
 zobaczył akcję i postanowił zostać ratownikiem. Został **wybitnym specjalistą od lawin**. Jadzia wznosi toast
 **„Za życie”**, a pan Marek dodaje: **„I za rozsądek”**.
@@ -112,7 +112,7 @@ sprawdzić, czy jego ciupaga nie jest „made in China”.
 
 Wieczorem pan Stanisław zakłada **dawny strój ratownika**: pumpy, czerwony sweter z **błękitnym krzyżem**, blachę
 przewodnicką, serdak i kapelusz. (Wcześniej zza drzwi wołał „Niech was licho, skubańce” — to były **mole**.)
-W lesie każdy ma przejść sam **sto kroków** ze światłem telefonu. **Franek gubi telefon.** Potem wszyscy
+W lesie każdy ma zrobić **sto kroków** (dzieci same) ze światłem telefonu. **Franek gubi telefon.** Potem wszyscy
 zakładają **czołówki** i las przestaje być straszny. Najlepsze jest to, że **ręce są wolne**. Pan Stanisław
 opowiada, że dorożkarze zakładają czołówki **koniom**, a dawniej ratownicy robili czołówki **z mydelniczki**,
 a jeszcze wcześniej chodzili z pochodniami. Na koniec rozdaje **raczki** (napisy „front” i „back”). Wracają, śpiewając
@@ -155,10 +155,11 @@ opowie o narciarzu z Kasprowego.
 Rodzina idzie **9 km z Palenicy Białczańskiej** nad **Morskie Oko**, które jest **całkiem zamarznięte**. Zosia
 żałuje, że nie pojechała **fasiągiem**, czyli zaprzęgiem. Wieczorem pan Stanisław opowiada: w **1938 roku** rannych
 znoszono **w siatce na bambusie**. Narciarzy zwożono w **toboganie**, prymitywnych sankach. Pan Jędrzej dodaje, że dziś rannego zwozi się
-w **akii** (metalowych sankach) i robi to dwóch ratowników. Ojciec pana Stanisława wiózł kiedyś rannego narciarza
-z Kasprowego. Tobogan mu uciekł, a zatrzymał go **przeciwstok**. Ranny zawołał: **„Ależ pan jeździ, panie
-ratowniku!”**. Ciocia Jadzia dodaje, że co roku w lany poniedziałek na Kalatówkach są zawody na starym sprzęcie
-o Wielkanocne Jajo. Trasę po **ratraku** nazywa się **sztruksem**, bo śnieg wygląda jak materiał w prążki.
+w **akii** (metalowych sankach) i robi to dwóch ratowników. Ciocia Jadzia dodaje, że co roku w lany poniedziałek
+na Kalatówkach są zawody na starym sprzęcie o Wielkanocne Jajo. Ojciec pana Stanisława wiózł kiedyś rannego
+narciarza z Kasprowego, a o **ratrakach** nikt wtedy nie słyszał (dziś trasę po ratraku nazywa się **sztruksem**,
+bo śnieg wygląda jak materiał w prążki). Tobogan mu uciekł, a zatrzymał go **przeciwstok**. Ranny zawołał:
+**„Ależ pan jeździ, panie ratowniku!”**.
 
 Ciocia Jadzia opowiada o **lokomotywie, która w 1982 roku ruszyła sama**. Pociąg do Krakowa zjechał w ostatniej
 chwili na bocznicę w Białym Dunajcu, a lokomotywa wyhamowała na wzniesieniu za miejscowością **Lasek**, tuż
@@ -233,7 +234,7 @@ wyrwała drzwi**. On zapytał: **„No i co, pojechoł?”**. Niedźwiedź z Muz
 gdy załamał się pod nim lód. Żartowano, że ze strachu przed panią **Marią Krzeptowską**. Naprawdę mocno śpią zimą
 tylko **świstaki** (od końca września do kwietnia, budzą się co trzy tygodnie na siusiu). Niedźwiedź zimuje
 w **gawrze**, je **jagody i lepiężnik**, waży blisko 600 kg. Magda wyjęła kratę z okna spiżarni w leśniczówce Wanta i wypiła
-**kocioł barszczu**. Razem ze swoimi dziećmi skończyła w **zoo**, bo przestały bać się ludzi. Półtoraroczny **niedźwiadek** z Doliny
+**kocioł barszczu**. Razem ze swoimi dziećmi skończyła w **zoo**, bo straciły lęk przed ludźmi i stały się dla nich niebezpieczne. Półtoraroczny **niedźwiadek** z Doliny
 Chochołowskiej został zabity przez turystów, którzy go dokarmiali. Dziś jest wypchany w **Centrum Edukacji
 Przyrodniczej TPN**. Ciocia Jadzia: **„To my, ludzie, jesteśmy najgroźniejszymi drapieżnikami”**. Zasady TPN:
 nie chodzić po zmroku i nie zabierać psów.
@@ -294,7 +295,7 @@ Potem dzieci witają się z naczelnikiem i zwiedzają centralę od piwnicy (maga
 **wspinaczkowe poddasze** i siłownię. Pod balkonem w kojcach czekają psy **Lufa i Laki**. W garażach Frankowi najbardziej podobają się
 **skutery**. Zosia pyta, **dlaczego krzyż jest błękitny**. Pan Jędrzej opowiada o **Bernardzie z Aosty**, zakonniku,
 który założył schroniska w Alpach (od niego nazwano **bernardyny**). Bernard został patronem ratowników, dlatego
-krzyż jest ich symbolem. **Błękitny kolor wybrał Mariusz Zaruski**, żeby krzyż odróżniał się od **Czerwonego
+krzyż jest ich symbolem. **Błękitny kolor wybrał Mariusz Zaruski**, żeby krzyż odróżniał się od innych, głównie od **Czerwonego
 Krzyża**. **Jasiek** mówi z dumą o **„Rycerzach Błękitnego Krzyża”**.
 
 ## Sokół w heliporcie (s. 239–251)
@@ -303,12 +304,12 @@ W heliporcie na **Kamieńcu** dzieci poznają załogę: pilota **Andrzeja**, dru
 pokładowego **Grześka**, ratowników dołowych **Łukasza i Maćka** i mechanika **Adama**. Załoga jest gotowa do lotu
 **w 5 minut**. Ratownicy rzucają wtedy wszystko i zapominają o garnkach na kuchence, dlatego niemal
 wszystkie garnki są przepalone. Sokół **mieści 12 osób**. Na pokładzie chodzi się na kolanach,
-w **nakolannikach**. Pan Maciej ma często podrapaną twarz, bo przerażeni ranni podczas wciągania na linie walą go po hełmie i twarzy. W ścianie
+w **nakolannikach**. Pan Maciej nieraz miał podrapaną twarz, bo przerażeni ranni podczas wciągania na linie walą go po hełmie i twarzy. W ścianie
 hangaru jest **wycięty kształt śmigłowca**.
 
 TOPR ma **jeden śmigłowiec**. Gdy jest na przeglądzie, pomagają policyjni lub wojskowi piloci ze swoim Sokołem. Gdy
-nadlatuje **niebieski, policyjny śmigłowiec**, turyści często udają, że to nie oni wzywali pomocy. Historia: **SM-1 w 1962 roku** nie dał rady polecieć do Pięciu Stawów
-i wylądował na Ornaku. **MI-2 rozbił się w 1975 roku**, a jego wrak porąbano siekierą. **Pierwszego Sokoła TOPR dostał
+nadlatuje **niebieski, policyjny śmigłowiec**, turyści często udają, że to nie oni wzywali pomocy. Historia: **SM-1 w 1962 roku** miał zabrać rannego z Pięciu Stawów,
+ale nie dał rady wzbić się tak wysoko i wylądował na Ornaku. **MI-2 rozbił się w 1975 roku**, a jego wrak porąbano siekierą. **Pierwszego Sokoła TOPR dostał
 od prezydenta Lecha Wałęsy.** Rozbił się w **1994 roku** w Dolinie Olczyskiej, zginęło czterech ludzi. Podmuch
 śmigłowca jest bardzo silny, kiedyś zrzucił w przepaść buty i koszulkę śpiącego turysty. Franek pyta, czy
 zmęczony turysta może wezwać śmigłowiec. **„Nie, nie i jeszcze raz nie”**. Ale pan Jędrzej mówi: „Dobrze, że o to pytasz”, i przypomina
