@@ -80,7 +80,6 @@
     color: var(--accent); background: var(--soft); border: 1.5px solid var(--accent);
     border-radius: 5px; padding: .05em .45em; white-space: nowrap;
   }
-  kbd .say, .baza .say { font-size: .95em; }
   .baza.klucz { font-weight: normal; }
   /* Ikonka „uwaga”: znak ⚠ jako kolorowe emoji ⚠️ */
   .uwaga {
@@ -90,17 +89,12 @@
   hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
   #error { color: #cf222e; }
 
-  /* Słówka z tłumaczeniem i wymową */
+  /* Słówka z tłumaczeniem */
   .slowko { position: relative; white-space: nowrap; }
   .slowko .word {
     font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer;
     border-bottom: 2px dotted var(--accent);
   }
-  .say {
-    font-size: .8em; background: none; border: 0; padding: 0 0 0 .2em; cursor: pointer;
-    opacity: .75; vertical-align: baseline;
-  }
-  .say:hover { opacity: 1; }
   .slowko .tr {
     position: absolute; left: 0; top: 100%; z-index: 10; margin-top: 4px;
     background: var(--bubble); color: var(--fg); border: 1px solid var(--line);
@@ -123,7 +117,6 @@
     border: 1px solid var(--line); border-radius: 4px; padding: 0 .4em; white-space: nowrap;
   }
   .pickword { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: inherit; }
-  .pick .say { display: inline-block; }   /* bez przekreślenia przy złej odpowiedzi */
   .pick.ok { color: var(--ok); background: var(--ok-bg); border-color: var(--ok); }
   .pick.bad { color: var(--bad); background: var(--bad-bg); border-color: var(--bad); text-decoration: line-through; }
   .gapin {
@@ -234,32 +227,7 @@
     });
   }
 
-  // --- wymowa (synteza mowy przeglądarki) ---
-  const synth = window.speechSynthesis;
-  let voice = null;
-  // Tylko głosy brytyjskie (en-GB). Najlepiej brzmią głosy „Natural/Online” (Edge),
-  // potem „Google UK English” (Chrome), potem systemowe (np. Daniel na iPhonie).
-  // Amerykańskiego głosu celowo nie bierzemy nawet awaryjnie.
-  function pickVoice() {
-    const gb = (synth ? synth.getVoices() : []).filter(v => /^en[-_]GB$/i.test(v.lang));
-    const rank = v => /natural|online/i.test(v.name) ? 0 : /google/i.test(v.name) ? 1 : 2;
-    gb.sort((a, b) => rank(a) - rank(b));
-    voice = gb[0] || null;
-  }
-  if (synth) { pickVoice(); synth.addEventListener('voiceschanged', pickVoice); }
-  function say(text) {
-    if (!synth) return;
-    synth.cancel();
-    // Słowa pisane WERSALIKAMI (np. UP, IN w ramkach) głos czytałby jak skróty.
-    if (text === text.toUpperCase()) text = text.toLowerCase();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'en-GB';
-    if (voice) u.voice = voice;
-    u.rate = 0.85;
-    synth.speak(u);
-  }
-
-  // <span title="tłumaczenie">słowo</span>  →  słowo z ukrytym tłumaczeniem + 🔊
+  // <span title="tłumaczenie">słowo</span>  →  słowo z ukrytym tłumaczeniem
   function enhanceWords(root) {
     root.querySelectorAll('span[title]').forEach(span => {
       const word = span.textContent;
@@ -284,16 +252,7 @@
         w.setAttribute('aria-expanded', String(open));
       });
 
-      box.append(w);
-      if (synth) {
-        const s = document.createElement('button');
-        s.type = 'button'; s.className = 'say'; s.textContent = '🔊';
-        s.setAttribute('aria-label', 'Wymowa: ' + word);
-        s.title = 'Posłuchaj wymowy';
-        s.addEventListener('click', e => { e.stopPropagation(); say(word); });
-        box.append(s);
-      }
-      box.append(bubble);
+      box.append(w, bubble);
       span.replaceWith(box);
     });
     document.addEventListener('click', () => {
@@ -419,26 +378,6 @@
     };
   }
 
-  // 🔊 przy odpowiedziach do wyboru, żeby odsłuchać wymowę. Wszystkie albo żadna:
-  // głośniki są tylko wtedy, gdy co najmniej połowa odpowiedzi w pytaniu jest krótka (1–3 słowa).
-  // Nie przy lukach (___) i odpowiedziach po polsku. Kliknięcie głośnika nie wybiera odpowiedzi.
-  function addSays(els) {
-    if (!synth) return;
-    const texts = els.map(el => el.textContent.replace(OPT_RE, '').replace(/[.,;:!?]+$/, '').trim());
-    if (texts.some(t => !t || /[_ąćęłńóśźż]/i.test(t))) return;
-    const short = texts.filter(t => t.split(/\s+/).length <= 3).length;
-    if (short * 2 < texts.length) return;
-    els.forEach((el, i) => { if (!el.querySelector('.say')) addSay(el, texts[i]); });
-  }
-  function addSay(el, text) {
-    const s = document.createElement('button');
-    s.type = 'button'; s.className = 'say'; s.textContent = '🔊';
-    s.setAttribute('aria-label', 'Wymowa: ' + text);
-    s.title = 'Posłuchaj wymowy';
-    s.addEventListener('click', e => { e.stopPropagation(); say(text); });
-    el.append(' ', s);
-  }
-
   // a/b/c/d jako zagnieżdżona lista pod pytaniem
   function setupNestedOptions(li, det, ans) {
     const L = letterOf(ans);
@@ -454,7 +393,6 @@
         else o.classList.add('bad');
       });
     });
-    addSays(opts);
     return true;
   }
 
@@ -486,7 +424,6 @@
       spans.push(span);
       frag.append(span, ' ');
     });
-    addSays(spans);
     node.replaceWith(frag);
     return true;
   }
@@ -519,7 +456,6 @@
         else box.classList.add('bad');
       });
       box.append(b);
-      if (synth && !options.some(t => /[_ąćęłńóśźż]/i.test(t))) addSay(box, o);
       strong.append(box, i + 1 < options.length ? ' / ' : ' ]');
     });
     return true;
@@ -652,13 +588,6 @@
       if (w.includes('_')) return;
       if (accepted.has(flat(w))) {
         box.classList.add('ok'); inputs.forEach(i => { i.readOnly = true; }); solve(inputs.map(i => i.value));
-        // po dobrej odpowiedzi 🔊 za kratkami — wymowa całego wyrazu (z kluczem, np. „guest house”)
-        if (synth && !box.nextElementSibling?.classList.contains('say')) {
-          const spoken = variants.flatMap(v => expand(v)).find(v => flat(v) === flat(w))?.trim() || w;
-          const tmp = document.createElement('span');
-          addSay(tmp, spoken);
-          box.after(...tmp.childNodes);
-        }
       } else box.classList.add('bad');
     };
     inputs.forEach((inp, k) => {
@@ -722,18 +651,6 @@
     const win = () => {
       mark('ok'); fields.forEach(f => { f.input.readOnly = true; }); solve(fields.map(f => f.input.value));
       if (onOk) onOk(fields[0].input.value);
-      // po dobrej odpowiedzi 🔊 za polem — wymowa wpisanego tekstu. Nie w lukach w tekstach do
-      // czytania (gapsOverride): tam odpowiedzi są po polsku.
-      // Całe zdanie z wpisaną odpowiedzią (bez nawiasów z podpowiedziami, „→”, „A:/B:”).
-      const clean = s => s.replace(/\([^)]*\)/g, ' ').replace(/_+/g, ' ').replace(/^\s*(→|[AB]:)\s*/, '')
-        .replace(/\s+([.,!?])/g, '$1').replace(/\s+/g, ' ').trim();
-      const spoken = clean(fields[0].pre + fields.map(f => ' ' + f.input.value + ' ' + f.post).join(''));
-      const last = fields[fields.length - 1].input;
-      if (synth && !gapsOverride && !fields.some(f => /[ąćęłńóśźż]/i.test(f.input.value)) && !last.nextElementSibling?.classList.contains('say')) {
-        const tmp = document.createElement('span');
-        addSay(tmp, spoken);
-        last.after(...tmp.childNodes);
-      }
     };
     // Enter / wyjście z pola: ocena ostateczna
     const check = () => {
@@ -765,7 +682,7 @@
     const tds = [...table.querySelectorAll('td')];
     const texts = tds.map(td => {
       const c = td.cloneNode(true);
-      c.querySelectorAll('.tr, .say').forEach(x => x.remove());   // bez dymka z tłumaczeniem
+      c.querySelectorAll('.tr').forEach(x => x.remove());   // bez dymka z tłumaczeniem
       return c.textContent.replace(/\s+/g, ' ').trim();
     });
     if (!texts.length || texts.some(t => t.length > 40)) return null;
@@ -849,11 +766,8 @@
       }
       if (!node) return;
       const texts = opts.map(o => {
-        const c = o.cloneNode(true);
-        c.querySelectorAll('.say').forEach(x => x.remove());
-        return c.textContent.replace(OPT_RE, '').trim();
+        return o.textContent.replace(OPT_RE, '').trim();
       });
-      const speak = synth && !texts.some(t => /[_ąćęłńóśźż]/i.test(t));
       const strong = document.createElement('strong');
       strong.append('[ ');
       texts.forEach((t, i) => {
@@ -868,7 +782,6 @@
           box.classList.toggle('bad', opts[i].classList.contains('bad'));
         });
         box.append(b);
-        if (speak) addSay(box, t);
         strong.append(box, i + 1 < texts.length ? ' / ' : ' ]');
       });
       const mm = node.textContent.match(gapRe);
@@ -969,10 +882,6 @@
       fixLinks(content);
       enhanceWords(content);
       enhanceExercises(content);
-      // 🔊 w ramce z wyrazem bazowym <kbd> (słowotwórstwo). Dodawane po zadaniach,
-      // żeby głośnik nie wchodził do tekstu, po którym rozpoznajemy zapisany postęp.
-      if (synth) content.querySelectorAll('kbd').forEach(k => addSay(k, k.textContent.trim()));
-      // …i w ramce ze słowem-kluczem w transformacjach (<span class="baza">BELONG</span>)
       // ⚠ → kolorowe emoji ⚠️. Na końcu, bo sprawdzanie odpowiedzi rozpoznaje uwagi po znaku ⚠.
       const warn = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
       const warnNodes = [];
@@ -993,7 +902,6 @@
       content.querySelectorAll('span.baza').forEach(b => {
         if (!/^[A-Z][A-Z' ]*$/.test(b.textContent.trim())) return;
         b.classList.add('klucz');
-        if (synth) addSay(b, b.textContent.trim());
       });
       addSectionNav();
       const hdr = () => document.documentElement.style.setProperty("--hdr", document.querySelector("header").offsetHeight + "px");
