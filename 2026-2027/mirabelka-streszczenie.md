@@ -73,7 +73,7 @@ Mija czas. Mirabelka niecierpliwi się, bo **wciąż nie rodzi owoców**. Latem 
 kompot, a pomaga jej **Chaim**: chudy, w śnieżnobiałej koszuli bez kołnierzyka i spodniach przepasanych
 sznurkiem. Jest biedny: jego tata **handluje śledziami na Kercelaku**, a mama jest **praczką**. Chaim radzi
 poczekać jeszcze tydzień, ale Dorka **wyjeżdża do Świdra na wakacje**. Chaim nigdy nie był na wakacjach ani
-nad morzem. W jego wyobraźni podwórko zmienia się w **Królestwo Jamajki**. Gdynię i Zakopane zna z pocztówek
+nad morzem. W jego wyobraźni podwórko zmienia się w **królestwo Jamajki**. Gdynię i Zakopane zna z pocztówek
 od Dorki.
 
 Wieczorem młodszy pan Alfus szuka kota **Maćka** (szarobury dachowiec, „łapserdak”). Mirabelka szepcze liśćmi,
@@ -115,7 +115,7 @@ kończy się zdaniem: **„Tego lata pierwszy raz rodzę owoce”**.
 ## Noamek i wybuch wojny (s. 65–76)
 
 Dorka rodzi synka. Pani Halina chciała imienia Zygmunt albo Bolesław, ale Chaim wybiera **Noam**, od imienia
-**Noemi, „dająca rozkosz”**. Chaim rozkręca interes Alfusów: **wypożycza stroje przez cały rok** i daje
+**Noemi, „dająca rozkosz”**. Chaim rozkręca interes Alfusów: **wypożycza stroje nie tylko na karnawał, ale i w innych porach roku** i daje
 **ogłoszenia także w gazetach pisanych innymi literami** (np. w „Rzeczpospolitej”). Mirabelka rodzi coraz więcej. Mówi małemu Noamkowi, że owoce będą
 słodkie **za dwa tygodnie**, a Dorka powtarza to słowo w słowo, choć jej nie rozumie. Noamek rozumie drzewo.
 Chaim martwi się, że nie zdążą z kompotem, bo **wojna może wybuchnąć**.
@@ -194,7 +194,7 @@ Mirabelka wyjaśnia (oni nie słyszą): **„Słodycz w moich owocach nasyca si�
 Lusia nie chce zostawić drzewa samego i **sadzi pestkę**: „zasadzimy jej córeczkę”, mówi Staszek. W ziemi
 znajdują **koraliki** z wesela Dorki i Chaima. Robotnik z siekierą chce ściąć Mirabelkę, bo **według planów
 będzie tu nowa ulica Wałowa**. Staszek wytrąca mu siekierę: **„stoję w obronie socjalistycznej
-mirabelki”**. Następnego dnia **przywiązują Mirabelkę żelazną obręczą do kikuta mamy**. Staszek daje Lusi
+mirabelki”**. Chyba następnego dnia **przywiązują Mirabelkę żelazną obręczą do kikuta mamy**. Staszek daje Lusi
 **sznurek koralików** zamiast pierścionka i prosi ją o rękę.
 
 ## Nowa mirabelka i Dorotka (s. 115–133)
@@ -206,7 +206,7 @@ mirabelki”**. Następnego dnia **przywiązują Mirabelkę żelazną obręczą 
 Lusia i Staszek mieszkają przy **Nowotki 10**. Mieszkanie dostali w nagrodę za odgruzowywanie (Staszek wyrabiał
 **ponad 300% normy**). Ich córka **Dorotka** (niebieskie oczy, jasne warkocze, skrzypce) rozmawia z mirabelką
 tak samo jak kiedyś Dorka: „Zależy, gdzie ucho przyłożyć”. Mówi **„wdechowo”**. Z okna **redaktora Jurka**
-słychać radio i piosenkę **„Czerwony autobus”**. Na Marszałkowskiej rośnie pałac imienia Stalina. Tata Dorotki
+słychać radio i piosenkę **„Czerwony autobus”**. Na Marszałkowskiej budują pałac, który ma nosić imię Stalina. Tata Dorotki
 przynosi z budowy na **Złotej** kotka. Mirabelka podpowiada imię **Maciek**. Dorotka pyta, kiedy
 będą owoce, bo mama chce upiec ciasto na jej imieniny. Mirabelka odpowiada jak kiedyś jej mama: **„Wszystko w swoim czasie”**.
 
@@ -219,7 +219,7 @@ odnaleźć Noamka. Pani Rebeka: **„Pomoc za pomoc. Smutek za smutek”**.
 ## Duchy z Nalewek i powrót Noama (s. 134–147)
 
 Pan Staszek **wraca z więzienia** pociągiem. Pałac nie nosi już imienia Stalina. Dorotka mówi, że tatę trzymały
-przy życiu **kompoty z mirabelek**. Kiedy był w więzieniu, ktoś się nad nimi opiekował: znalazł się portfel,
+przy życiu **kompoty z mirabelek**. Kiedy był w więzieniu, ona i mama czuły, jakby ktoś się nimi opiekował: znalazł się portfel,
 radio samo się ściszało, a kot Maciek zamarł przed wazonem, **jakby karcił go ktoś bardzo wysoki**. Naprzeciwko,
 gdzie była fabryka szczotek, budują **ambasadę chińską**. Starszy pan Alfus podpowiada, a Dorotka wykopuje
 spod drzewa **koraliki** na prezent dla mamy.

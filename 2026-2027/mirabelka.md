@@ -60,11 +60,11 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
    - d) kot Maciek
    <details><summary>odpowiedź</summary>c — młoda mirabelka<br>Mówi o sobie: „Ja to mam szczęście! […] Mam szczęście, że żyję”. Starą mirabelkę nazywa „mamą”.</details><br>
 2. Skąd według narratorki naprawdę bierze się słodycz mirabelek? *(s. 7–8)*
-   - a) z miłości: ludzie kochają drzewa, a drzewa kochają ludzi
+   - a) z miłości ludzi i drzew
    - b) tylko ze słońca
    - c) z deszczu i wiatru
    - d) z dobrej ziemi pod kamienicą
-   <details><summary>odpowiedź</summary>a — z miłości<br>Tam, gdzie rośnie, nie dociera wiele słońca, więc chodzi o coś innego: „Po prostu ludzie nas kochają…”. Ta myśl wraca po wojnie, gdy owoce są gorzkie.</details><br>
+   <details><summary>odpowiedź</summary>a — z miłości<br>Ludzie kochają drzewa, a drzewa kochają ludzi. Tam, gdzie rośnie, nie dociera wiele słońca, więc chodzi o coś innego: „Po prostu ludzie nas kochają…”. Ta myśl wraca po wojnie, gdy owoce są gorzkie.</details><br>
 3. Z kim według narratorki drzewa mogą się dogadać? *(s. 8)*
    - a) z każdym, kto mówi po polsku
    - b) tylko z kotami
@@ -114,11 +114,11 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) za siedzenie na krzesełkach
     <details><summary>odpowiedź</summary>d — za krzesełka<br>Bogatsi siadają na krzesełkach, a biedniejsi na ławkach, bo ławki są za darmo.</details><br>
 11. Dlaczego Dorka wystroiła się w czerwony płaszczyk i koronkową sukienkę? *(s. 17)*
-    - a) bo był Pesach i szła z rodzicami do synagogi na Tłomackiem
+    - a) bo był Pesach
     - b) bo miała urodziny
     - c) bo szła na wesele
     - d) bo wyjeżdżała do Świdra
-    <details><summary>odpowiedź</summary>a — był Pesach (Pascha, święto wiosny)<br>Szeptem wyjaśnia, że będą rozmawiać z Panem Bogiem, którego imienia nie wolno wypowiadać. Tak mówi rabin Steinberg.</details><br>
+    <details><summary>odpowiedź</summary>a — był Pesach (Pascha, święto wiosny)<br>Szła z rodzicami do synagogi na Tłomackiem. Szeptem wyjaśnia, że będą rozmawiać z Panem Bogiem, którego imienia nie wolno wypowiadać. Tak mówi rabin Steinberg.</details><br>
 12. Od kogo Dorka dostała kolorowe koraliki? *(s. 18)*
     - a) od mamy
     - b) od Chaima
@@ -127,10 +127,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     <details><summary>odpowiedź</summary>c — od braci Alfusów<br>Mają na Nalewkach 24 fabryczkę strojów karnawałowych: cekiny, strusie pióra, hafty, koraliki. Na nitkę Dorka nawlekła je sama.</details><br>
 13. Co leży na stołach w czasie sederu, przykryte serwetką? *(s. 19)*
     - a) chałka
-    - b) maca, czyli specjalny kruchy chleb
+    - b) maca
     - c) czulent
     - d) kugiel
-    <details><summary>odpowiedź</summary>b — maca<br>Seder to uroczysta kolacja w Pesach. Bogatsi jedzą pieczony barani udziec, biedniejsi kurze skrzydełka, a wszyscy jajko posypane popiołem, tarte jabłka, migdały i orzechy.</details><br>
+    <details><summary>odpowiedź</summary>b — maca<br>To specjalny kruchy, cienki chleb. Seder to uroczysta kolacja w Pesach. Bogatsi jedzą pieczony barani udziec, biedniejsi kurze skrzydełka, a wszyscy jajko posypane popiołem, tarte jabłka, migdały i orzechy.</details><br>
 14. Co mama odpowiada na pytanie: „Mamo, a kto to jest Bóg?” *(s. 19)*
     - a) „Nie wiem, córeczko”
     - b) „To Wielkie Drzewo”
@@ -147,11 +147,11 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) bo czeka na tramwaj z placu Muranowskiego
     <details><summary>odpowiedź</summary>a — chce już rodzić owoce<br>Mama ma gałęzie pełne żółtych kulek, a ona nic. Złości się, gdy Dorka przykłada ucho do jej pnia i mówi: „Nic nie słychać”.</details><br>
 16. Jak wyglądał Chaim, gdy przyszedł pomóc Dorce zbierać mirabelki? *(s. 23)*
-    - a) był gruby i nosił kapelusz
-    - b) miał surdut i lakierki
-    - c) był chudy, miał śnieżnobiałą koszulę bez kołnierzyka i spodnie przepasane sznurkiem
-    - d) miał mundur szkolny i tornister
-    <details><summary>odpowiedź</summary>c — chudy, biała koszula, spodnie na sznurku<br>Jest biedny, mieszka w oficynie, nosi rozdeptane łapcie. Koszula jest zawsze czysta, bo jego mama jest praczką.</details><br>
+    - a) był gruby, nosił kapelusz i długi czarny płaszcz
+    - b) miał elegancki surdut, krawat i lakierki
+    - c) był chudy, miał białą koszulę bez kołnierzyka i spodnie na sznurku
+    - d) miał granatowy mundurek szkolny i tornister
+    <details><summary>odpowiedź</summary>c — chudy, biała koszula, spodnie na sznurku<br>Koszula jest „śnieżnobiała”, a spodnie „przepasane sznurkiem”. Jest biedny, mieszka w oficynie, nosi rozdeptane łapcie. Koszula jest zawsze czysta, bo jego mama jest praczką.</details><br>
 17. Czym zajmują się rodzice Chaima? *(s. 23–24)*
     - a) pan Joszua jest buchalterem, a pani Rebeka fryzjerką
     - b) oboje szyją futra na Wałowej
@@ -173,9 +173,9 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
 20. W co zamienia się podwórko pana Friedmana w wyobraźni Chaima? *(s. 26)*
     - a) w Gdynię z portem
     - b) w zamek króla
-    - c) w Królestwo Jamajki, do którego płynie się statkiem pirackim
+    - c) w królestwo Jamajki
     - d) w Ogród Krasińskich
-    <details><summary>odpowiedź</summary>c — w Królestwo Jamajki<br>Z patykiem w ręku można też udawać kierowcę autobusu, który jedzie do Zakopanego.</details><br>
+    <details><summary>odpowiedź</summary>c — w królestwo Jamajki<br>Trzeba do niego przypłynąć statkiem pirackim. Z patykiem w ręku można też udawać kierowcę autobusu, który jedzie do Zakopanego.</details><br>
 21. Jak nazywa się kot braci Alfusów? *(s. 28)*
     - a) Maciek
     - b) Burek
@@ -185,9 +185,9 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
 22. Jak Mirabelka pomogła młodszemu panu Alfusowi znaleźć kota? *(s. 29)*
     - a) zrzuciła owoc na jego kapelusz
     - b) zawołała Dorkę
-    - c) zaszeptała liśćmi na wietrze: „Tuuu jessst Maacieeek!”
+    - c) zaszeptała razem z liśćmi, gdzie jest kot
     - d) zatrzęsła gałęzią, aż kot spadł
-    <details><summary>odpowiedź</summary>c — zaszeptała liśćmi<br>Kot siedział na gałęzi mamy. Bracia ściągnęli go po drabinie, bo mama jest wysoka.</details><br>
+    <details><summary>odpowiedź</summary>c — zaszeptała liśćmi<br>Wykorzystała podmuch wiatru: „Tuuu jessst Maacieeek!”. Kot siedział na gałęzi mamy. Bracia ściągnęli go po drabinie, bo mama jest wysoka.</details><br>
 23. Na czyjej gałęzi młodszy pan Alfus powiesił w podziękowaniu sznurek koralików? *(s. 29)*
     - a) na gałęzi Mirabelki
     - b) na gałęzi mamy
@@ -196,10 +196,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     <details><summary>odpowiedź</summary>b — na gałęzi mamy<br>Mirabelka się złości, bo to ona powiedziała, gdzie jest Maciek. Złość jej mija, bo mamie ładnie w koralikach.</details><br>
 24. Co Dorka odpowiada, gdy Chaim pyta: „Co z nami będzie”? *(s. 32)*
     - a) „Musimy się rozstać”
-    - b) „Pobierzemy się. Ty będziesz moim mężem, a ja będę twoją żoną”
+    - b) „Pobierzemy się”
     - c) „Zapytamy rodziców”
     - d) „Pojedziemy razem nad morze”
-    <details><summary>odpowiedź</summary>b — „Pobierzemy się”<br>Chaim odpowiada, że to niemożliwe, a Dorka: „Wszystko jest możliwe, Chaimku”.</details><br>
+    <details><summary>odpowiedź</summary>b — „Pobierzemy się”<br>„Wszystko będzie dobrze. Pobierzemy się. Ty będziesz moim mężem, a ja będę twoją żoną.” Chaim odpowiada, że to niemożliwe, a Dorka: „Wszystko jest możliwe, Chaimku”.</details><br>
 25. Dlaczego według Chaima on i Dorka nie mogą być razem? *(s. 34)*
     - a) bo Dorka jest bogata, a on biedny
     - b) bo są za młodzi
@@ -207,10 +207,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) bo Dorka kocha innego
     <details><summary>odpowiedź</summary>a — ona bogata, on biedny<br>Wylicza: jej tata to buchalter u Simonsa, mama czyta poezję po francusku, a jego ojciec handluje śledziami. Dorka trzy razy odpowiada: „No i co z tego?”, a na koniec: „To mi nie przeszkadza”.</details><br>
 26. Jak Mirabelka ściągnęła pod drzewo starszego pana Alfusa, żeby zobaczył Dorkę i Chaima razem? *(s. 36–37)*
-    - a) zrzuciła owoce pod drzwi fabryczki
+    - a) zrzuciła dojrzałe owoce pod drzwi fabryczki
     - b) zawołała go po imieniu
-    - c) wysłała zapach do kasztanów
-    - d) zaczęła trząść liśćmi, choć nie było wiatru, i zwabiła kota Maćka
+    - c) wysłała zapach do kasztanów w Ogrodzie Krasińskich
+    - d) trzęsła liśćmi bez wiatru i zwabiła kota
     <details><summary>odpowiedź</summary>d — trzęsła liśćmi i zwabiła kota<br>Maciek wskoczył na jej gałąź, a pan Alfus przybiegł po niego. Zobaczył splecione dłonie Dorki i Chaima i bardzo się zamyślił. To była „intryga” Mirabelki.</details><br>
 
 ## Chaim buchalterem, szabat i ślub (s. 40–62)
@@ -222,10 +222,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) pożyczkę na beczki ze śledziami
     <details><summary>odpowiedź</summary>a — posadę buchaltera, 100 zł miesięcznie<br>Wcześniej Chaim myślał, że przejmie po tacie beczki ze śledziami. Zaczął pracę od następnego dnia.</details><br>
 28. Dlaczego starszy pan Alfus pomógł Chaimowi? *(s. 41)*
-    - a) bo był jego wujem
+    - a) bo był jego wujem ze strony mamy
     - b) bo sam kiedyś sprzedawał śledzie i ożenił się z córką bankiera
-    - c) bo poprosiła go pani Halina
-    - d) bo potrzebował kogoś do noszenia worków
+    - c) bo poprosiła go o to pani Halina, mama Dorki
+    - d) bo potrzebował kogoś silnego do noszenia worków
     <details><summary>odpowiedź</summary>b — sam kiedyś sprzedawał śledzie i kochał piękną dziewczynę<br>Jego żona, piękna pani Sara, była córką bankiera.</details><br>
 29. Dlaczego Dorka nie słyszy już Mirabelki? Co mówi na to mama? *(s. 42)*
     - a) że Dorka jest obrażona
@@ -246,16 +246,16 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) czulent
     <details><summary>odpowiedź</summary>c — dwie chałki<br>Przed szabatem sprząta się dom, „jakby dom miała odwiedzić jakaś królowa”. Tuż przed zachodem słońca zapala się świece.</details><br>
 32. Dlaczego w szabat chałkę moczy się w soli? *(s. 44)*
-    - a) bo jest za słodka
-    - b) bo tak jest zdrowiej
-    - c) bo sól przynosi szczęście
+    - a) bo chałka jest za słodka i trzeba ją osolić
+    - b) bo sól chroni chleb przed zepsuciem
+    - c) bo sól przynosi szczęście w nowym tygodniu
     - d) bo życie to nie tylko słodycz, potrafi być też słone
     <details><summary>odpowiedź</summary>d — życie bywa też słone<br>Potem je się rybę, rosół z macowymi kuleczkami, mięso z kuglem i cymesem i deser, a na zakończenie kolacji czyta się Torę. W sobotę po synagodze je się czulent.</details><br>
 33. Czym pan Jan przekonywał żonę, że stroje karnawałowe to poważny interes? *(s. 47)*
-    - a) że Alfusowie są bogaci
+    - a) że Alfusowie płacą Chaimowi najwięcej w Warszawie
     - b) że „bajki to przyszłość”: ludzie chcą się przebierać za postacie z bajek
-    - c) że Chaim jest bardzo przystojny
-    - d) że karnawał trwa cały rok
+    - c) że Chaim jest najprzystojniejszym chłopcem na Nalewkach
+    - d) że karnawał trwa w Warszawie przez cały rok
     <details><summary>odpowiedź</summary>b — „Bajki to przyszłość!”<br>Podał przykład Andersena, którego książki świetnie się sprzedają. Pani Halina uważała, że przebieranie się za Królewnę Śnieżkę to niepoważna sprawa.</details><br>
 34. Co pani Halina miała w posagu, gdy ojciec Jana nie chciał ich ślubu? *(s. 48)*
     - a) kamienicę
@@ -265,9 +265,9 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     <details><summary>odpowiedź</summary>c — pierzynę i złote kolczyki<br>Pan Jan przypomina żonie, że oni też się kochali, choć jego ojciec nie chciał tego ślubu.</details><br>
 35. Co pan Joszua zarzucał rodzinie Dorki? *(s. 48–49)*
     - a) że nie są bogobojni: pani Halina je niekoszerne ciastka i czyta francuską poezję
-    - b) że są za biedni
-    - c) że ukradli mu beczkę śledzi
-    - d) że nie lubią Chaima
+    - b) że są za biedni, żeby wyprawić córce wesele
+    - c) że pan Jan ukradł mu beczkę śledzi na Kercelaku
+    - d) że pan Jan pracuje w szabat w Pasażu Simonsa
     <details><summary>odpowiedź</summary>a — nie są bogobojni<br>Pytał z oburzeniem, czy ktoś z nich zagląda do Halachy (żydowskiego prawa religijnego).</details><br>
 36. O ile lat pan Joszua jest starszy od pani Rebeki? *(s. 50)*
     - a) o pięć
@@ -282,10 +282,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) „Wszystko w swoim czasie”
     <details><summary>odpowiedź</summary>c — „Miłość jest wszystkim”<br>„Bez miłości nie byłoby nas na świecie, córeczko. Bez miłości świata by nie było.”</details><br>
 38. Co przeżyła Mirabelka, zanim Dorka i Chaim wzięli ślub? *(s. 52–56)*
-    - a) pożar i suszę
+    - a) pożar sąsiedniej kamienicy, a latem suszę
     - b) huragan, a na wiosnę ciężkie czapy śniegu na gałęziach
-    - c) atak siekierą
-    - d) powódź
+    - c) ulewę, która podmyła jej korzenie
+    - d) powódź, gdy wylała Wisła
     <details><summary>odpowiedź</summary>b — huragan i śnieg<br>Wołała o pomoc mamę, Dorkę i Chaima, ale nikt jej nie słyszał. Sama wygrała z wiatrem i wytrzymała ciężar śniegu.</details><br>
 39. Gdzie odbyło się przyjęcie przed ślubem Dorki i Chaima? *(s. 57)*
     - a) w domu weselnym na ulicy Franciszkańskiej
@@ -318,9 +318,9 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) wypuścili gołębie
     <details><summary>odpowiedź</summary>b — koraliki i cekiny<br>Na szczęście, zdrowie i długie życie. Tańczący wdeptali je w ziemię. Te koraliki będą wracać przez całą książkę.</details><br>
 44. Co odpowiada mama, gdy Mirabelka pyta, czemu nie pomogła jej w czasie huraganu i śniegu? *(s. 62)*
-    - a) „Bo spałam”
-    - b) „Bo nie słyszałam”
-    - c) „Bo sama się bałam”
+    - a) „Bo spałam jeszcze zimowym snem”
+    - b) „Bo myślałam, że Dorka ci pomoże”
+    - c) „Bo sama bałam się huraganu”
     - d) „Bo jesteś już na tyle dorosła, że musisz sobie radzić sama”
     <details><summary>odpowiedź</summary>d — bo jest już dorosła<br>Część 1 kończy się zdaniem: „Tego lata pierwszy raz rodzę owoce”.</details><br>
 
@@ -339,9 +339,9 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) od imienia Nehemiasz, „pocieszenie”
     <details><summary>odpowiedź</summary>c — od Noemi, „dająca rozkosz”<br>Chaim, patrząc na synka, czuje nieustającą rozkosz. Skoro urodził się syn, z Noemi zrobił się Noam.</details><br>
 47. Jakie pomysły Chaima rozkręciły interes braci Alfusów? *(s. 66)*
-    - a) szycie mundurów i futer
-    - b) sprzedaż koralików na targu
-    - c) otwarcie sklepu z zabawkami
+    - a) szycie mundurów dla wojska i futer dla kuśnierzy z Wałowej
+    - b) sprzedaż koralików i cekinów na targu na Kercelaku
+    - c) otwarcie sklepu z zabawkami obok Pasażu Simonsa
     - d) wypożyczanie strojów nie tylko na karnawał i ogłoszenia także w gazetach pisanych innymi literami
     <details><summary>odpowiedź</summary>d — wypożyczanie nie tylko na karnawał i ogłoszenia<br>Stroje wypożyczano nie tylko na karnawał, ale i w innych porach roku. Ogłoszenia były nie tylko w „Hajncie” czy „Unzer Ekspress”, ale też w czasopismach, „które używają innych liter”, np. w „Rzeczpospolitej” i „Robotniku”. Nawet kot Maciek dostawał coraz lepsze ryby i kręcił nosem na łososia.</details><br>
 48. Za ile czasu według Mirabelki (i Dorki, która powtórzyła to słowo w słowo) owoce będą słodziutkie? *(s. 67–69)*
@@ -370,9 +370,9 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     <details><summary>odpowiedź</summary>d — zakryła włosy chustką<br>Na letnim niebie pojawiły się „czarne potwory z białymi krzyżami na skrzydłach” (czyli samoloty). Pan Izaak trzymał przy piersi futerał ze skrzypcami, a starszemu panu Alfusowi posiwiała broda.</details><br>
 52. W jakim stanie Chaim wrócił z wojny? *(s. 76)*
     - a) bez jednej nogi, o kuli, w zniszczonym mundurze
-    - b) ranny w rękę
-    - c) cały i zdrowy, z medalem
-    - d) nie wrócił
+    - b) z ręką na temblaku, w podartym płaszczu
+    - c) cały i zdrowy, z medalem na piersi
+    - d) nie wrócił z wojny
     <details><summary>odpowiedź</summary>a — bez nogi, o kuli<br>Mirabelka mówi: „Nie będę już nic opisywać. Słów mi zabrakło”. Wcześniej żądała od Boga, żeby Chaim wrócił.</details><br>
 
 ## Okupacja i słoik ze złotem (s. 77–88)
@@ -380,7 +380,7 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
 53. Od kogo Mirabelka dowiaduje się, co to znaczy „okupant”? *(s. 77)*
     - a) od Dorki
     - b) od mamy
-    - c) od kasztana, który przysyła wiadomość zapachem
+    - c) od kasztana
     - d) od kota Maćka
     <details><summary>odpowiedź</summary>c — od kasztana, zapachem<br>„Okupant, znaczy obcy, który teraz rządzi naszym miastem”. Mirabelka się oburza: „Ja zawsze jestem u siebie!”.</details><br>
 54. Za jakie drzewo jeden z okupantów wziął Mirabelkę? *(s. 78)*
@@ -396,15 +396,15 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) bo Chaim nie nosił opaski z gwiazdą
     <details><summary>odpowiedź</summary>d — nie nosił opaski z gwiazdą<br>Krzyczał: „Wo ist der Stern?!”. Dorka miała na rękawie opaskę z niebieską gwiazdą („Ta gwiazda na opasce nie spłynęła z nieba”).</details><br>
 56. Kim jest Schultz? *(s. 81)*
-    - a) okupantem-garbusem, który przejął pracownie kuśnierzy na Wałowej
+    - a) okupantem-garbusem z Wałowej
     - b) policjantem z długą pałką
     - c) nowym stróżem kamienicy
     - d) oszustem, który ukradł złoto
-    <details><summary>odpowiedź</summary>a — okupant-garbus z Wałowej<br>Krzyczy i bije szwaczki, które szyją mundury dla wojska. Nigdy nie patrzy na Mirabelkę, tylko w ziemię.</details><br>
+    <details><summary>odpowiedź</summary>a — okupant-garbus z Wałowej<br>Przejął pracownie kuśnierzy. Krzyczy i bije szwaczki, które szyją mundury dla wojska. Nigdy nie patrzy na Mirabelkę, patrzy prawie wyłącznie w ziemię.</details><br>
 57. Skąd według plotek wziął się garb Schultza? *(s. 83)*
     - a) z ciężkiej pracy w młodości
     - b) z rany na wojnie
-    - c) z nieszczęścia: jego ukochana siostra spaliła się w pożarze
+    - c) po tym, jak jego siostra spłonęła
     - d) urodził się z garbem
     <details><summary>odpowiedź</summary>c — siostra zginęła w pożarze<br>Pani Rebeka mówi, że nie można swojego nieszczęścia zamieniać na bicie innych.</details><br>
 58. Co oznacza „godzina policyjna”? *(s. 81–82)*
@@ -417,8 +417,8 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - a) koraliki z wesela
     - b) kompot z mirabelek
     - c) listy do Dorki
-    - d) złoto: ocalałe oszczędności i kolczyki Haliny
-    <details><summary>odpowiedź</summary>d — złoto<br>Miało być zapłatą dla człowieka, który obiecał przechować całą siódemkę na wsi. Zakopały je w listopadzie. Mirabelka została „strażniczką słoika ze złotem”, czyli strażniczką ich życia.</details><br>
+    - d) złoto
+    <details><summary>odpowiedź</summary>d — złoto<br>Były to „wszystkie nasze ocalałe oszczędności plus moje kolczyki”, mówi pani Halina. Miało być zapłatą dla człowieka, który obiecał przechować całą siódemkę na wsi. Zakopały je w listopadzie. Mirabelka została „strażniczką słoika ze złotem”, czyli strażniczką ich życia.</details><br>
 60. Kto wykopał słoik ze złotem? *(s. 87)*
     - a) pani Halina i pani Rebeka
     - b) pan Joszua i pan Jan
@@ -433,7 +433,7 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     <details><summary>odpowiedź</summary>c — „Tam, gdzie nie ma ludzi, staraj się być człowiekiem”<br>Mirabelka poczuła się przez moment człowiekiem, a nie drzewem. Zdanie o błędzie (b) cytuje z Talmudu starszy pan Alfus.</details><br>
 62. Dlaczego ucieczka na wieś się nie udała? *(s. 87–88)*
     - a) bo złapali ich na granicy getta
-    - b) bo człowiek, który miał ich ukryć, okazał się oszustem: ukradł złoto i wydał ich okupantowi
+    - b) bo człowiek, który miał ich ukryć, był oszustem
     - c) bo Noamek się rozchorował
     - d) bo nie zdążyli przed godziną policyjną
     <details><summary>odpowiedź</summary>b — oszust ukradł złoto i ich wydał<br>Cała siódemka wróciła do getta. Nie rozstrzelano ich, podobno dzięki Schultzowi. Ale to mogą być plotki lip i kasztanów.</details><br>
@@ -466,10 +466,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     <details><summary>odpowiedź</summary>d — Maciek, po kocie<br>Kot uciekł za mur: „Kotom wolno przechodzić przez mur. Ludziom nie wolno”. Chaim musiał wybrać imię sam, bo Dorka była „jakby nieobecna”.</details><br>
 67. Co pani Irena robi z prawdziwymi imionami i nazwiskami dzieci? *(s. 91, 94)*
     - a) wysyła je do Ameryki
-    - b) zapisuje je, wkłada do butelki i zakopuje w ogródku obok jabłonki
+    - b) zakopuje je w butelce obok jabłonki
     - c) daje je rabinowi
     - d) pali je, żeby nikt ich nie znalazł
-    <details><summary>odpowiedź</summary>b — zakopuje w butelce obok jabłonki<br>Po wojnie dzieci mają wrócić do prawdziwych imion. Mirabelka wie o butelce od jabłonki, bo drzewa ze sobą rozmawiają.</details><br>
+    <details><summary>odpowiedź</summary>b — zakopuje w butelce obok jabłonki<br>Zapisuje je na kartkach, wkłada do butelki i zakopuje w ogródku. Po wojnie dzieci mają wrócić do prawdziwych imion. Mirabelka wie o butelce od jabłonki, bo drzewa ze sobą rozmawiają.</details><br>
 68. Co odpowiada pani Irena, gdy Chaim pyta, ile to będzie kosztować? *(s. 91)*
     - a) „Sto złotych”
     - b) „Zapłaci pan po wojnie”
@@ -492,23 +492,23 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) Wielkie Drzewo
     <details><summary>odpowiedź</summary>d — Wielkie Drzewo<br>W jej wyobraźni to wielkie, stare drzewo, w którym są wszystkie drzewa: owocowe, liściaste i iglaste.</details><br>
 71. Jak zginął pan Jan, tata Dorki? *(s. 97)*
-    - a) zastrzelono go przy bramie na ulicy Żelaznej, gdy chciał przemycić worek kartofli
+    - a) zastrzelono go przy bramie na ulicy Żelaznej
     - b) umarł na tyfus
     - c) zginął w powstaniu
     - d) wywieziono go z Umschlagplatzu
-    <details><summary>odpowiedź</summary>a — przy bramie na Żelaznej, z workiem kartofli<br>Chciał przeszmuglować jedzenie dla rodziny.</details><br>
+    <details><summary>odpowiedź</summary>a — przy bramie na Żelaznej, z workiem kartofli<br>Chciał przeszmuglować worek kartofli dla rodziny.</details><br>
 72. Po co Dorka przyszła pod drzewo z dziurawym koszykiem? *(s. 98)*
     - a) żeby zakopać złoto
-    - b) żeby pozbierać mirabelki na podróż, choć tego lata nie było owoców
+    - b) żeby nazbierać mirabelek na podróż
     - c) żeby się pożegnać z mamą-mirabelką
     - d) żeby zebrać koraliki
     <details><summary>odpowiedź</summary>b — „na podróż”, choć owoców nie było<br>Wrzucała do koszyka „nieistniejące mirabelki”. Jakby cofnęła się w czasie i znów była małą dziewczynką.</details><br>
 73. Dokąd według Dorki odjeżdża pociąg z Umschlagplatzu? *(s. 99)*
     - a) do Świdra
     - b) do Ameryki
-    - c) nad morze, a Noamek ma być w Jastarni i budować zamki z piasku
+    - c) nad morze
     - d) do Zakopanego
-    <details><summary>odpowiedź</summary>c — nad morze<br>Mirabelka wie, że pociąg jedzie „do jakiegoś obozu z kolczastymi drutami, z którego już nigdy się nie wraca”. Dorka mówi, że wyjechało już prawie trzysta tysięcy ludzi.</details><br>
+    <details><summary>odpowiedź</summary>c — nad morze<br>Dorka mówi też, że podobno Noamek jest w Jastarni i buduje zamki z piasku. Mirabelka wie, że pociąg jedzie „do jakiegoś obozu z kolczastymi drutami, z którego już nigdy się nie wraca”. Według Dorki „mówi się”, że wyjechało już prawie trzysta tysięcy ludzi.</details><br>
 74. Co pani Halina miała w rękach, gdy zaganiano ludzi do wagonu? *(s. 100)*
     - a) słoik z kompotem
     - b) futerał ze skrzypcami
@@ -516,11 +516,11 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) tekturową walizkę i tomik poezji Słowackiego
     <details><summary>odpowiedź</summary>d — walizkę i tomik Słowackiego<br>Pani Rebeka była bez peruki. Odjechali też pan Joszua i bracia Alfusowie.</details><br>
 75. Dlaczego Chaim nie poszedł z Dorką na Umschlagplatz? *(s. 101)*
-    - a) bo chciał umrzeć inaczej: „z bronią w ręku”, jak żołnierz
+    - a) bo chciał zginąć z bronią w ręku
     - b) bo był chory
     - c) bo ukrył się u pani Ireny
     - d) bo pracował u Schultza
-    <details><summary>odpowiedź</summary>a — chciał zginąć jak żołnierz<br>Powiedział to nocą rodzicom. Mirabelka wie to od lipy przed kamienicą Friedmana.</details><br>
+    <details><summary>odpowiedź</summary>a — chciał zginąć jak żołnierz<br>„Jak żołnierz chcę zginąć”: powiedział to nocą rodzicom. Mirabelka wie to od lipy przed kamienicą Friedmana.</details><br>
 76. Kim jest pan w długim płaszczu, z którym Chaim rozmawia pod drzewem? *(s. 101)*
     - a) Schultzem
     - b) panem Friedmanem
@@ -537,8 +537,8 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - a) pierwszego dnia, na ulicy Gęsiej
     - b) w bunkrze na Miłej 18
     - c) w pociągu z Umschlagplatzu
-    - d) trzeciego dnia walk, z bronią w ręku, broniąc manufaktury strojów karnawałowych
-    <details><summary>odpowiedź</summary>d — trzeciego dnia, broniąc fabryczki Alfusów<br>W bunkrze na Miłej 18 zginął pan Mordechaj i wielu powstańców. Walki trwały do maja.</details><br>
+    - d) trzeciego dnia walk, broniąc manufaktury
+    <details><summary>odpowiedź</summary>d — trzeciego dnia, broniąc fabryczki Alfusów<br>Zginął „z bronią w ręku, broniąc manufaktury strojów karnawałowych”. W bunkrze na Miłej 18 zginął pan Mordechaj i wielu powstańców. Walki trwały do maja.</details><br>
 79. Co się stało ze starą mirabelką, mamą narratorki, w czasie powstania? *(s. 103)*
     - a) „zamieniła się w płomień”
     - b) ścięli ją okupanci
@@ -561,11 +561,11 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) nie miały smaku
     <details><summary>odpowiedź</summary>b — gorzkie jak piołun<br>Staszek spróbował i wypluł. Mirabelka tłumaczy: „Słodycz w moich owocach nasyca się miłością ludzi”, a wokół były tylko spalone cegły i smutek.</details><br>
 82. Co Lusia i Staszek robili w zburzonym mieście? *(s. 110–112)*
-    - a) budowali Pałac Kultury
+    - a) handlowali na Kercelaku
     - b) sadzili drzewa w Ogrodzie Krasińskich
     - c) szukali swoich rodzin
-    - d) odgruzowywali dzielnicę, mieszkali w obozie obok stadionu
-    <details><summary>odpowiedź</summary>d — odgruzowywali<br>Musieli do przyszłego tygodnia odgruzować plac Muranowski. Wywozili taczkami spalone cegły z Nalewek.</details><br>
+    - d) odgruzowywali dzielnicę
+    <details><summary>odpowiedź</summary>d — odgruzowywali<br>Mieszkali w obozie obok stadionu. Musieli do przyszłego tygodnia odgruzować plac Muranowski. Wywozili taczkami spalone cegły z Nalewek.</details><br>
 83. Co zrobiła Lusia, żeby Mirabelka nie była taka samotna? *(s. 110–111)*
     - a) zasadziła obok pestkę z jej owocu
     - b) przyniosła jej kota
@@ -575,21 +575,21 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
 84. Co Staszek znalazł w ziemi pod Mirabelką i zebrał do kaszkietu? *(s. 110–111)*
     - a) złote monety
     - b) słoik ze złotem
-    - c) kolorowe koraliki z wesela Dorki i Chaima
+    - c) kolorowe koraliki
     - d) klucz do kamienicy
-    <details><summary>odpowiedź</summary>c — koraliki<br>Zebrał je zamiast gorzkich owoców. To te same koraliki, które pan Alfus rozsypał „na szczęście i pomyślność”.</details><br>
+    <details><summary>odpowiedź</summary>c — koraliki<br>Zebrał je zamiast gorzkich owoców. To te same koraliki, które starszy pan Alfus rozsypał „na szczęście i pomyślność” podczas ślubu Dorki i Chaima.</details><br>
 85. Dlaczego robotnik z siekierą chciał ściąć Mirabelkę? *(s. 112–113)*
     - a) bo potrzebował drewna na opał
     - b) bo według planów miała tu biec nowa ulica Wałowa
     - c) bo drzewo było chore
     - d) bo kazał mu Staszek
     <details><summary>odpowiedź</summary>b — przez plan nowej ulicy Wałowej<br>Staszek wytrącił mu siekierę i powiedział: „stoję w obronie socjalistycznej mirabelki”. Mirabelka nie rozumie słowa „towarzysz”.</details><br>
-86. Jak Staszek i Lusia zabezpieczyli Mirabelkę następnego dnia? *(s. 114)*
-    - a) postawili wokół niej płot
+86. Jak Staszek i Lusia zabezpieczyli Mirabelkę („chyba następnego dnia”)? *(s. 114)*
+    - a) pomalowali jej pień na biało
     - b) przesadzili ją
     - c) wywiesili tabliczkę „Nie ścinać”
-    - d) przywiązali ją żelazną obręczą do kikuta mamy i drutami
-    <details><summary>odpowiedź</summary>d — przywiązali obręczą do pnia mamy<br>Lusia: „Teraz jak już nie ucieknie, to może zacznie rodzić słodsze owoce”.</details><br>
+    - d) przywiązali ją do kikuta mamy
+    <details><summary>odpowiedź</summary>d — przywiązali do pnia mamy<br>Przywiązali ją żelazną obręczą i przytwierdzili drutami, żeby się wyprostowała. Lusia: „Teraz jak już nie ucieknie, to może zacznie rodzić słodsze owoce”.</details><br>
 87. Co Staszek dał Lusi, gdy poprosił ją o rękę? *(s. 115)*
     - a) pierścionek
     - b) sznurek koralików
@@ -601,12 +601,12 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
 
 88. Kto opowiada historię od strony 115? *(s. 115)*
     - a) córka Mirabelki, wyrosła z pestki zasadzonej przez Lusię i Staszka
-    - b) wciąż ta sama młoda mirabelka
-    - c) Dorotka
-    - d) mirabelka pod Waszyngtonem
+    - b) wciąż ta sama młoda mirabelka z Nalewek
+    - c) Dorotka, córka pani Lusi i pana Staszka
+    - d) mirabelka pod Waszyngtonem, wyrosła z pestki
     <details><summary>odpowiedź</summary>a — córka, wyrosła z pestki Lusi i Staszka<br>Zaczyna jak jej mama: „Ja to mam szczęście!”. Dawna narratorka jest teraz „mamą”, a „babcią” jest stara mirabelka, z której spalony pieniek rozsypał się już w proch.</details><br>
 89. Jak nazywa się ulica, przy której mniej więcej w miejscu dawnych Nalewek mieszkają Lusia i Staszek? *(s. 117)*
-    - a) Andersa
+    - a) Złota
     - b) Marszałkowska
     - c) Nowotki
     - d) Długa
@@ -624,10 +624,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     - d) z targu na Kercelaku, nazwali go Noam
     <details><summary>odpowiedź</summary>a — z budowy na Złotej, Maciek<br>Kotek zgubił się mamie w gruzach obok pałacu, który budują „Ruscy”. Imię podpowiedziała mirabelka i od razu wyjaśnia czytelnikom: „Tak nazywał się kot panów Alfusów!”.</details><br>
 92. Za co aresztowano tatę Dorotki, pana Staszka? *(s. 131)*
-    - a) za kradzież cegieł
+    - a) za kradzież cegieł z ruin getta
     - b) za to, że mówił, że Stalin to łobuz, i za to, że ma brata w Ameryce
-    - c) za obronę mirabelki
-    - d) za słuchanie zagranicznego radia
+    - c) za obronę mirabelki przed robotnikiem z siekierą
+    - d) za to, że nie wyrabiał normy przy odgruzowywaniu
     <details><summary>odpowiedź</summary>b — za słowa o Stalinie i brata w Ameryce<br>W nocy przyszli panowie w szarych prochowcach i kapeluszach. Mirabelka mówi: „Za to się nie aresztuje ludzi”.</details><br>
 93. Jaką umowę zawierają z Mirabelką dawni mieszkańcy Nalewek? *(s. 132)*
     - a) że będą jej pilnować przed siekierą
@@ -639,17 +639,17 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
 ## Duchy z Nalewek i powrót Noama (s. 134–147)
 
 94. Co według Dorotki trzymało tatę przy życiu w więzieniu? *(s. 135–136)*
-    - a) listy od córki
+    - a) listy od córki, które czytał co wieczór
     - b) kompoty z mirabelek, które mama mu zawoziła
-    - c) piosenki z radia
-    - d) koraliki od Lusi
+    - c) piosenki z radia, które słyszał przez okno
+    - d) sznurek koralików od pani Lusi
     <details><summary>odpowiedź</summary>b — kompoty z mirabelek<br>Były takie słodkie, że dawały mu nadzieję. Mirabelka „puchnie z dumy i szczęścia”.</details><br>
 95. Co spotkało kota Maćka, gdy chciał strącić wazon z różami? *(s. 137)*
-    - a) zamarł i patrzył w górę, jakby karciły go oczy kogoś bardzo wysokiego
-    - b) spadł z kredensu
-    - c) wazon sam się przesunął
-    - d) pani Lusia go złapała
-    <details><summary>odpowiedź</summary>a — zamarł, jakby ktoś bardzo wysoki go karcił<br>Mirabelka prawie się zdradza: „Bo panowie Alfusowie są bardzo, bardzo wysocy”. W domu działy się też inne dziwne rzeczy: znaleziony portfel, lampka, ściszone radio.</details><br>
+    - a) zamarł i patrzył w górę, jakby ktoś go karcił
+    - b) spadł z kredensu razem z wazonem
+    - c) wazon sam przesunął się na środek stołu
+    - d) pani Lusia złapała go w ostatniej chwili
+    <details><summary>odpowiedź</summary>a — zamarł, jakby karciły go oczy kogoś bardzo, bardzo wysokiego<br>Mirabelce wyrywa się („zdradzam się jak głupia”): „Bo panowie Alfusowie są bardzo, bardzo wysocy”. W domu działy się też inne dziwne rzeczy: znaleziony portfel, lampka, ściszone radio.</details><br>
 96. Jaki prezent dla mamy Dorotka wykopała spod drzewa? *(s. 138)*
     - a) stary słoik
     - b) monetę
@@ -658,15 +658,15 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
     <details><summary>odpowiedź</summary>d — koraliki<br>Podpowiedział to starszy pan Alfus. Dorotka ucieszyła się, bo takie same koraliki tata dał mamie zamiast pierścionka zaręczynowego.</details><br>
 97. Jaki bardzo trudny utwór pojawiał się nagle na pulpicie Dorotki, gdy w domu panował niepokój? *(s. 140)*
     - a) kaprys Paganiniego
-    - b) sonatina
+    - b) walc Straussa
     - c) „Czerwony autobus”
     - d) polonez Szopena
     <details><summary>odpowiedź</summary>a — kaprys Paganiniego<br>Dorotka mówi, że jeszcze „za Chiny Ludowe” nie potrafi tego zagrać. Mówi też, że „jakby coś nas prosiło o coś, na co nie mamy wpływu. O coś, czego nie można wykonać”. Książka sugeruje, że to smutne duchy z Nalewek, które chcą odnaleźć Noamka.</details><br>
 98. Jak Mirabelka przywołała Noamka? *(s. 141–142)*
     - a) poprosiła redaktora Jurka o ogłoszenie w radiu
-    - b) napisała list
+    - b) poprosiła Dorotkę, żeby napisała do niego list
     - c) wysłała z jesiennym wiatrem zapach z wołaniem „Noamku z dawnej Wałowej, gdzie jesteś?!”
-    - d) poprosiła o to kasztany
+    - d) poprosiła kasztany z Ogrodu Krasińskich, żeby go szukały
     <details><summary>odpowiedź</summary>c — wysłała zapach z wołaniem<br>Zapach przeleciał nad miastem i spadł do ogródka z jabłonką, pod którą pani Irena zakopała butelkę z imionami dzieci.</details><br>
 99. Kiedy na podwórku przy Nowotki pojawił się Noam? *(s. 145)*
     - a) wiosną, w czasie kwitnienia
@@ -690,10 +690,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
      - d) u Ryśki z podwórka
      <details><summary>odpowiedź</summary>a — u rudej Zosi spod szesnastki<br>Tata Zosi jest wojskowym i dostał od wojska mieszkanie.</details><br>
 102. Co się stało z Maćkiem na uniwersytecie? *(s. 151, 153)*
-     - a) dostał nagrodę za wiersze
-     - b) poznał tam Dorotkę
+     - a) dostał nagrodę za swoje wiersze
+     - b) poznał tam Dorotkę, swoją przyszłą żonę
      - c) pobito go, bo stanął w obronie studentów
-     - d) zgubił legitymację
+     - d) zgubił legitymację i go nie wpuszczono
      <details><summary>odpowiedź</summary>c — pobito go<br>Był tam „asystentem czy kimś takim”. Mówi: „Jak się dzieje niesprawiedliwość, to trzeba protestować. Nawet jeśli ci grożą pobiciem”. Lipy mówią o gazach łzawiących na Krakowskim Przedmieściu.</details><br>
 103. Skąd wyjeżdżali ludzie, których wyrzucano z kraju? *(s. 154–155)*
      - a) z Umschlagplatzu
@@ -701,10 +701,10 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
      - c) z Dworca Centralnego
      - d) z lotniska
      <details><summary>odpowiedź</summary>b — z Dworca Gdańskiego<br>To bardzo niedaleko od Umschlagplatzu, skąd w czasie wojny wywożono ludzi. Przyjaciele odprowadzali ich i płakali.</details><br>
-104. Czym Mirabelka i Dorotka przekonują Maćka, żeby nie wyjeżdżał? *(s. 156)*
-     - a) że ma tu dobrą pracę
-     - b) że za granicą jest zimno
-     - c) że rodzice Dorotki go potrzebują
+104. Co przypominają Maćkowi Dorotka i Mirabelka (choć on Mirabelki nie słyszy), żeby nie wyjeżdżał? *(s. 156)*
+     - a) że ma tu dobrą pracę i dobrych przyjaciół
+     - b) że za granicą nikt nie przeczyta jego wierszy
+     - c) że rodzice Dorotki bardzo go potrzebują
      - d) że nie po to pani Irena wyprowadziła go z getta, żeby teraz dał się wypędzić
      <details><summary>odpowiedź</summary>d — przypominają mu panią Irenę<br>Dorotka: „Zastanów się, kim jesteś. Co przeszedłeś […] Kocham cię”. Z okna redaktora Jurka słychać piosenkę: „Lecz Ludzi Dobrej Woli jest więcej”.</details><br>
 
@@ -800,18 +800,18 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
 119. Co uświadomił sobie pan Izaak, gdy oddał skrzypce Dorotce? *(s. 184)*
      - a) że skrzypce i tak były zepsute
      - b) że już nie umie grać
-     - c) że może grać bez skrzypiec, bo muzyka jest w nim, a nie w instrumencie
+     - c) że może grać bez skrzypiec
      - d) że lepiej grać na klarnecie
-     <details><summary>odpowiedź</summary>c — muzyka jest w nim<br>„Tam, gdzie my jesteśmy, nie potrzebujemy już przedmiotów. Wystarczą myśli i uczucia.” Zagrał na niewidzialnych skrzypcach tęczową melodię nad całą okolicą.</details><br>
+     <details><summary>odpowiedź</summary>c — może grać bez skrzypiec<br>„Bo muzyka jest tak naprawdę we mnie, a nie w skrzypcach. […] Tam, gdzie my jesteśmy, nie potrzebujemy już przedmiotów. Wystarczą myśli i uczucia.” Zagrał na niewidzialnych skrzypcach tęczową melodię nad całą okolicą.</details><br>
 120. Dlaczego stara pani Lusia może rozmawiać z mirabelką, choć nie jest dzieckiem? *(s. 186–187)*
      - a) bo przeszła operację uszu
      - b) bo mirabelka mówi głośniej
-     - c) bo starzy ludzie w myślach i uczuciach wracają do czasów dzieciństwa
+     - c) bo starzy ludzie wracają myślami do dzieciństwa
      - d) bo nauczyła ją tego Dorotka
      <details><summary>odpowiedź</summary>c — starzy ludzie wracają do dzieciństwa<br>Pani Lusia chodzi o balkoniku i ma siwy koczek. Mirabelka mówi, że starzy ludzie też potrafią być piękni.</details><br>
 121. Co powiedziała ze łzami pani Lusia, gdy przyłożyła ucho do pnia, a mirabelka zapytała: „Co słychać?” *(s. 188–189)*
      - a) że Dorotka wraca z Ameryki
-     - b) że na ich podwórku będą budować apartamentowiec
+     - b) że na podwórku zbudują apartamentowiec
      - c) że urodziła się Dotty
      - d) że pan Izaak znów gra
      <details><summary>odpowiedź</summary>b — że na podwórku powstanie apartamentowiec<br>Płakała i najpierw nie chciała tego powiedzieć. Odeszła z chodzikiem „jakby chodzik był srebrzystą łódką”.</details><br>
@@ -819,14 +819,14 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
      - a) wyrwała się z ziemi i uciekła
      - b) uschła ze starości
      - c) przesadzono ją do Ogrodu Krasińskich
-     - d) ścięli ją ludzie w kaskach warczącym narzędziem ze „stalowymi zębiskami” (czyli piłą)
-     <details><summary>odpowiedź</summary>d — została ścięta<br>Stało się to o świcie. Z ciemności wyłonili się Chaim, Dorka, pan Jan, pani Halina, pani Rebeka, pan Joszua, panowie Alfusowie i pan Izaak, którzy wyciągnęli do niej dłonie.</details><br>
+     - d) ścięli ją ludzie w kaskach
+     <details><summary>odpowiedź</summary>d — została ścięta<br>Stało się to o świcie. Jeden z ludzi w kaskach trzymał warczący przedmiot, „z którego wystają stalowe zębiska” (czyli piłę). Z ciemności wyłonili się Chaim, Dorka, pan Jan, pani Halina, pani Rebeka, pan Joszua, panowie Alfusowie i pan Izaak, którzy wyciągnęli do niej dłonie.</details><br>
 
 ## Mirabelka pod Waszyngtonem i słowo od autora (s. 191–200)
 
 123. Gdzie rośnie ostatnia narratorka? *(s. 191)*
      - a) w Ogrodzie Krasińskich
-     - b) na Muranowie
+     - b) w Gdyni
      - c) w pięknym ogrodzie pod Waszyngtonem
      - d) w Jastarni
      <details><summary>odpowiedź</summary>c — pod Waszyngtonem<br>Wyrosła z pestki zabranej przez Dorotkę. Mówi: „ja pochodzę z Polski”.</details><br>
@@ -871,7 +871,7 @@ zamknięte (a/b/c/d), na końcu pytania otwarte o problematykę i ściąga.
      - b) na ulicy Nowotki, dziś generała Andersa
      - c) pod Waszyngtonem
      - d) w Świdrze
-     <details><summary>odpowiedź</summary>b — na Nowotki (dziś Andersa)<br>Na sąsiednim podwórku rosła mirabelka, a w ziemi szukał z kolegami koralików i cekinów. Inspiracją były reportaże Hanny Krall. Autor pisze, że mirabelka naprawdę wróciła z Ameryki, i radzi szukać jej na Muranowie.</details><br>
+     <details><summary>odpowiedź</summary>b — na Nowotki (dziś Andersa)<br>Na sąsiednim podwórku rosła mirabelka, a z koleżankami i kolegami wydobywał z ziemi kolorowe koraliki i cekiny. Inspiracją były reportaże Hanny Krall. Autor pisze, że mirabelka naprawdę wróciła z Ameryki, i radzi szukać jej na Muranowie.</details><br>
 
 ---
 
@@ -892,7 +892,7 @@ Na teście mogą się pojawić krótkie odpowiedzi pisemne. Spróbuj odpowiedzie
 6. Dlaczego Maciek nie wyjechał z kraju za pierwszym razem, a za drugim razem wyjechał?
    <details><summary>przykładowa odpowiedź</summary>Za pierwszym razem przekonała go Dorotka: przypomniała mu, kim jest i co zrobiła dla niego pani Irena. Kochał Dorotkę, więc został. Trzynaście lat później, w stanie wojennym, uznał, że musi wyjechać dla dobra syna Wojtka. Mówił, że to przeklęte miejsce, bo domy zbudowano z cegieł getta, i że nie chce żyć w kraju, w którym ciągle ktoś kogoś prześladuje.</details><br>
 7. Co oznaczają w książce kolorowe koraliki braci Alfusów? Podaj, gdzie się pojawiają.
-   <details><summary>przykładowa odpowiedź</summary>To znak szczęścia i pamięci. Dorka nosi je na szyi, młodszy Alfus wiesza je na gałęzi mamy, na weselu Alfusowie obsypują nimi gości „na szczęście”. Koraliki zostają w ziemi: Staszek daje je Lusi zamiast pierścionka, Dorotka wykopuje je dla mamy. Na końcu ziemię z koralikami zalewa beton, ale szczepki mirabelki wracają do Polski.</details><br>
+   <details><summary>przykładowa odpowiedź</summary>To znak szczęścia i pamięci. Dorka nosi je na szyi, młodszy Alfus wiesza je na gałęzi mamy, na weselu Alfusowie obsypują nimi gości „na szczęście”. Koraliki zostają w ziemi: Staszek wykopuje je pod Mirabelką, a potem daje Lusi sznurek koralików zamiast pierścionka, Dorotka wykopuje je dla mamy. Na końcu ziemię z koralikami zalewa beton, ale szczepki mirabelki wracają do Polski.</details><br>
 8. Co znaczą słowa pana Macieja „życie jest zamknięte w pestce” i ostatnie zdanie mirabelki „Wracam tam, skąd pochodzę”?
    <details><summary>przykładowa odpowiedź</summary>Pestka niesie w sobie życie mamy, babci i prababci, więc kolejne mirabelki są ich „kontynuacją”. Tak samo ludzie noszą w sobie pamięć o przodkach i miejscu, z którego pochodzą. Choć mamę-mirabelkę ścięto, a korzenie zabetonowano, szczepki wracają do Polski. Pamięć o ludziach z Nalewek przetrwała i wraca do domu.</details><br>
 
@@ -1029,7 +1029,7 @@ W książce prawie nie ma dat. Lata w nawiasach to podpowiedź z historii, żeby
 - „Słodycz w moich owocach nasyca się miłością ludzi.”
 - „Pomoc za pomoc. Smutek za smutek.” (pani Rebeka)
 - „Jak się dzieje niesprawiedliwość, to trzeba protestować.” (Maciek)
-- „Ja wrastam w pamięć o tamtym mieście.” (po rozmowie z Romkiem)
+- „Ja wrastam w pamięć o tamtym mieście.” (mirabelka-córka, w czasie rozmowy z Romkiem)
 - „Muzyka jest tak naprawdę we mnie, a nie w skrzypcach.” (pan Izaak)
 - „Życie jest zamknięte w pestce.” (pan Maciej)
 - „Wracam tam, skąd pochodzę. […] Ja to mam szczęście!” (ostatnie słowa powieści)
