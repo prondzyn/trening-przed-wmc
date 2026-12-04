@@ -1,7 +1,7 @@
 # Beata Sabała-Zielińska, „TOPR. Tatrzańska przygoda Zosi i Franka”
 
-**Wielki Maraton Czytelniczy 2026/2027**, kategoria „Czytanie rozwija, czytanie wzbogaca” (klasy 4–6).
-Termin testu: **jeszcze nieogłoszony**.
+**Wielki Maraton Czytelniczy 2026/2027**, kategoria „Czytanie rozwija, czytanie wzbogaca” (klasy 4–6), lektura trzecia.
+Test w szkole: **od 11.01.2027**.
 
 Testy WMC sprawdzają przede wszystkim **szczegóły treści**: kto co powiedział, kto co zrobił, w jakiej kolejności
 i dlaczego coś się stało. Ta książka to nie tylko przygoda Zosi i Franka na feriach w Zakopanem. Jest w niej też
@@ -10,8 +10,8 @@ i drugie. Ten plik idzie po kolei przez całą książkę: najpierw pytania zamk
 otwarte o problematykę i ściąga.
 
 - **W pliku:** 139 pytań zamkniętych i 8 pytań otwartych.
-- **Najpierw przeczytaj** [streszczenie](topr-streszczenie.md): cała książka po kolei, na jeden wieczór.
-- **Prawdziwy test WMC** ma 20 zadań i 21 pkt. Jego próbną wersję znajdziesz w [teście próbnym](topr-test-probny.md).
+- **Najpierw przeczytaj** [streszczenie](03-topr-streszczenie.md): cała książka po kolei, na jeden wieczór.
+- **Prawdziwy test WMC** ma 20 zadań i 21 pkt. Jego próbną wersję znajdziesz w [teście próbnym](03-topr-test-probny.md).
 - **Jak korzystać:** najpierw zrób rozdział sam, dopiero potem rozwiń „odpowiedź”. Gdy coś się nie zgadza,
   wróć do książki, do strony podanej w nawiasie (numery stron z wydania Prószyński i S-ka).
 - **Szybka powtórka:** [Ściąga](#ściąga) na samym końcu: postacie, liczby, daty, sprzęt i kolejność zdarzeń.

@@ -1,13 +1,13 @@
 # Beata Sabała-Zielińska, „TOPR. Tatrzańska przygoda Zosi i Franka” — streszczenie
 
-**Wielki Maraton Czytelniczy 2026/2027**, klasy 4–6. Termin testu: **jeszcze nieogłoszony**.
+**Wielki Maraton Czytelniczy 2026/2027**, lektura trzecia. Test w szkole: **od 11.01.2027**.
 
 Streszczenie do przeczytania **przed** testem, najlepiej dzień wcześniej. Idzie po kolei przez całą książkę,
-tymi samymi częściami co [bank pytań](topr.md). **Pogrubione** są szczegóły, o które test lubi pytać: imiona,
+tymi samymi częściami co [bank pytań](03-topr.md). **Pogrubione** są szczegóły, o które test lubi pytać: imiona,
 liczby, daty, sprzęt i to, kto co zrobił. Numery stron z wydania Prószyński i S-ka.
 
 Streszczenie nie zastąpi książki. Pomoże sobie przypomnieć, co było po czym. Potem zrób
-[test próbny](topr-test-probny.md).
+[test próbny](03-topr-test-probny.md).
 
 ---
 

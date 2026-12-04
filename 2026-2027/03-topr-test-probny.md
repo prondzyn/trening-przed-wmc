@@ -1,6 +1,6 @@
 # Test próbny: „TOPR. Tatrzańska przygoda Zosi i Franka”
 
-**WMC 2026/2027**, klasy 4–6. Termin testu: **jeszcze nieogłoszony**.
+**WMC 2026/2027**, klasy 4–6, lektura trzecia. Test w szkole od **11.01.2027**.
 
 Ten test ma taki sam układ jak prawdziwy test WMC (według regulaminu 2026/2027):
 - **20 zadań**: **12 zamkniętych** (1–12, wybór a/b/c/d) i **8 otwartych** (13–20),
@@ -12,8 +12,8 @@ Oficjalne testy WMC są poufne: autorki ich nie publikują, a szkoły nie mogą 
 ułożyłem sam, według zapowiedzi z regulaminu: test sprawdza **znajomość treści** i **rozumienie problematyki**
 lektury. Pisz bez zaglądania do książki, a odpowiedzi rozwijaj dopiero na końcu.
 
-Więcej pytań do ćwiczenia jest w [banku pytań](topr.md) (139 pytań, rozdział po rozdziale, ze ściągą).
-Całą książkę po kolei przypomnisz sobie ze [streszczenia](topr-streszczenie.md).
+Więcej pytań do ćwiczenia jest w [banku pytań](03-topr.md) (139 pytań, rozdział po rozdziale, ze ściągą).
+Całą książkę po kolei przypomnisz sobie ze [streszczenia](03-topr-streszczenie.md).
 
 ---
 
@@ -113,4 +113,4 @@ Całą książkę po kolei przypomnisz sobie ze [streszczenia](topr-streszczenie
 ---
 
 **Ocena:** 19–21 pkt — świetnie · 15–18 pkt — dobrze, popraw zadania z błędami · poniżej 15 pkt — wróć do
-[banku pytań](topr.md) i do ściągi.
+[banku pytań](03-topr.md) i do ściągi.

@@ -20,17 +20,16 @@ razem 21 pkt. W sumie 126 pkt za sześć testów.
 |---|---|---|---|
 | 1 | Katarzyna Rygiel, „Piracki spadek. Na tropie tajemnic sprzed wieków” | 26.10.2026 | — |
 | 2 | Monika Radzikowska, „Wędrowcy z bagien” | 30.11.2026 | [streszczenie](2026-2027/02-wedrowcy-z-bagien-streszczenie.md) · [test próbny](2026-2027/02-wedrowcy-z-bagien-test-probny.md) · [bank pytań i ściąga](2026-2027/02-wedrowcy-z-bagien.md) |
-| 3 | ? | 11.01.2027 | |
+| 3 | Beata Sabała-Zielińska, „TOPR. Tatrzańska przygoda Zosi i Franka” | 11.01.2027 | [streszczenie](2026-2027/03-topr-streszczenie.md) · [test próbny](2026-2027/03-topr-test-probny.md) · [bank pytań i ściąga](2026-2027/03-topr.md) |
 | 4 | ? | 01.03.2027 | |
 | 5 | ? | 05.04.2027 | |
 | 6 | ? | 10.05.2027 | |
 
 Pozostałe lektury z listy: Harasimowicz „Mirabelka”, Navarro Durán „Iliada. Wersja nie dla dorosłych”,
-Sabała-Zielińska „TOPR. Tatrzańska przygoda Zosi i Franka”, Szostak „Wylinka”.
+Szostak „Wylinka”.
 
 Materiały gotowe z wyprzedzeniem (termin testu jeszcze nieogłoszony):
 
 | Lektura | Materiały |
 |---|---|
 | Cezary Harasimowicz, „Mirabelka” | [streszczenie](2026-2027/mirabelka-streszczenie.md) · [test próbny](2026-2027/mirabelka-test-probny.md) · [bank pytań i ściąga](2026-2027/mirabelka.md) |
-| Beata Sabała-Zielińska, „TOPR. Tatrzańska przygoda Zosi i Franka” | [streszczenie](2026-2027/topr-streszczenie.md) · [test próbny](2026-2027/topr-test-probny.md) · [bank pytań i ściąga](2026-2027/topr.md) |
